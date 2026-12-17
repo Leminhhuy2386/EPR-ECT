@@ -14,13 +14,75 @@ The **expected physics residual (EPR)** weights each candidate's dipole reconstr
 
 The shape classes are elliptical, rectangular, rectangular step, triangular step, and triangular. Dimensions are expressed in millimeters.
 
-## Main findings
+![Two-channel CNN estimator architecture](docs/figures/architecture.png)
 
-- At 55 directly supervised simulation maps, EPR increases clean test accuracy from **76.49% to 87.15%** and reduces length mean absolute error (MAE) from **1.319 to 0.235 mm**, relative to supervised learning.
-- For the EPR-Aug model pretrained with 230 labels, Physics FT increases measured crack accuracy from **53.3% to 76.7%** relative to supervised fine tuning, while increasing all three sizing errors.
-- The measured study contains ten cracks, all with length 10 mm. It uses held-out signals without labels during physics adaptation. These results do not establish performance on an independent acquisition campaign or a range of measured crack lengths.
+## Key Results
 
-Results use three training seeds on fixed data. Seed variation is distinct from measurement uncertainty and does not increase the number of independent specimens.
+### 1. Simulated 5-kHz Al7075 Label Efficiency (3,306 Test Maps, 3 Seeds)
+
+| Ref. maps | Method | Clean acc. (%) | Perturbed acc. (%) | $W$ MAE (mm) | $L$ MAE (mm) | $D$ MAE (mm) |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 55 | Supervised | 76.49 ± 0.54 | 75.63 ± 0.84 | 0.317 | 1.319 | 0.292 |
+| 55 | Pseudo-labeling | 77.98 ± 4.36 | 77.95 ± 4.37 | 0.362 | 1.379 | 0.334 |
+| 55 | **EPR** | **87.15 ± 0.61** | 83.60 ± 0.21 | **0.223** | **0.235** | **0.209** |
+| 55 | **EPR-Aug** | 86.55 ± 0.58 | **85.63 ± 0.54** | 0.240 | 0.245 | 0.218 |
+| 230 | Supervised | 91.49 ± 0.30 | 91.09 ± 0.50 | 0.146 | 0.651 | 0.165 |
+| 230 | **EPR** | **94.24 ± 0.26** | 92.17 ± 0.00 | **0.129** | **0.192** | **0.132** |
+| 230 | **EPR-Aug** | 93.52 ± 0.21 | **92.97 ± 0.20** | 0.135 | 0.233 | 0.143 |
+| 2,312 | Supervised | 97.59 ± 0.11 | 96.18 ± 0.26 | 0.104 | 0.499 | 0.125 |
+| 2,312 | **EPR** | **97.66 ± 0.09** | 95.02 ± 0.35 | 0.107 | **0.184** | **0.107** |
+| 2,312 | **EPR-Aug** | 97.24 ± 0.22 | **96.25 ± 0.08** | **0.103** | 0.197 | 0.113 |
+
+![Simulated 5-kHz label efficiency across six reference budgets](docs/figures/dipole_learning.png)
+
+### 2. Paired Component Controls (12,000 Steps, Strict FP32, 3 Seeds)
+
+| Comparison ($A - B$) | Ref. maps | $\Delta$ Clean acc. (pp) | $\Delta$ Pert. acc. (pp) | $\Delta W$ (mm) | $\Delta L$ (mm) | $\Delta D$ (mm) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **EPR − Hard-EPR** | 55 | **+12.72 ± 0.64** | **+10.24 ± 0.95** | −0.030 | −0.042 | −0.036 |
+| **EPR − Labeled-EPR** | 55 | **+11.17 ± 0.29** | **+8.97 ± 0.85** | −0.097 | **−0.877** | −0.082 |
+| Norm. residual − log residual | 55 | +0.13 ± 0.52 | +0.15 ± 0.38 | −0.002 | −0.018 | −0.001 |
+| **EPR − Hard-EPR** | 230 | **+1.63 ± 0.41** | **+1.35 ± 0.47** | +0.001 | −0.007 | −0.001 |
+| **EPR − Labeled-EPR** | 230 | **+2.17 ± 0.36** | **+1.59 ± 0.45** | −0.009 | **−0.149** | −0.009 |
+| Norm. residual − log residual | 230 | −0.13 ± 0.55 | −0.06 ± 0.10 | −0.004 | 0.000 | −0.002 |
+
+### 3. Measured 5-kHz Al7075 Surface Notches (10-Notch LOCO, 3 Seeds)
+
+| Pretraining | Adaptation / Control | Profile acc. (%) | $W$ MAE (mm) | $L$ MAE (mm) | $D$ MAE (mm) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| *230 simulated ref. maps* | | | | | |
+| EPR-Aug | No fine-tuning | 30.0 ± 0.0 | 0.684 ± 0.050 | 3.298 ± 1.402 | 0.647 ± 0.334 |
+| Supervised | Sup. FT | 70.0 ± 17.3 | 0.141 ± 0.038 | 1.888 ± 0.435 | 0.586 ± 0.037 |
+| Supervised | Physics FT | 76.7 ± 5.8 | 0.146 ± 0.031 | 1.747 ± 0.349 | 0.634 ± 0.056 |
+| EPR-Aug | Sup. FT | 53.3 ± 15.3 | 0.140 ± 0.013 | 1.303 ± 0.345 | 0.440 ± 0.104 |
+| EPR-Aug | Entropy FT | 33.3 ± 5.8 | 0.109 ± 0.011 | 0.781 ± 0.133 | 0.795 ± 0.043 |
+| **EPR-Aug** | **Physics FT** | **76.7 ± 5.8** | **0.144 ± 0.069** | **1.488 ± 0.386** | **0.555 ± 0.051** |
+| *2,312 simulated ref. maps* | | | | | |
+| Supervised | Sup. FT | 66.7 ± 11.5 | 0.092 ± 0.042 | 1.768 ± 0.868 | 0.471 ± 0.082 |
+| Supervised | Physics FT | 66.7 ± 5.8 | 0.107 ± 0.025 | 1.238 ± 0.351 | 0.523 ± 0.042 |
+| EPR-Aug | Sup. FT | 63.3 ± 5.8 | 0.108 ± 0.021 | 1.200 ± 0.318 | 0.479 ± 0.040 |
+| **EPR-Aug** | **Physics FT** | **83.3 ± 5.8** | **0.109 ± 0.010** | **1.056 ± 0.263** | **0.527 ± 0.024** |
+| *Direct library search (no network training)* | | | | | |
+| — | **Template inversion** | **90.0** | **0.396** | **0.400** | **0.718** |
+
+<p align="center">
+  <img src="docs/figures/measured_5k_results.png" width="46%" alt="LOCO profile identification on ten 5-kHz Al7075 notches" />
+</p>
+
+![Per-notch profile identification across ten Al7075 notches](docs/figures/classification_by_crack.png)
+
+![Flaw-level sizing estimates across ten Al7075 notches](docs/figures/measured_depth_predictions.png)
+
+> **Scope note:** The measured archive contains ten Al7075 notches (all with $L = 10$ mm; eight with $D \in \{2,3\}$ mm, corresponding to $1.67\text{--}2.50$ skin depths). Physics FT operates transductively in LOCO using held-out signals without labels. Results use three training seeds on fixed data; seed variation is distinct from measurement uncertainty.
+
+### 4. Single-Scan Inference Latency Across Dipole-Library Resolutions (Strict FP32, $B=1$)
+
+| Method | Tesla T4 GPU med. (p95) (ms/scan) | 2-Thread CPU med. (p95) (ms/scan) |
+| --- | ---: | ---: |
+| **CNN, end-to-end (library-free)** | **1.95 (2.11)** | **1.93 (2.07)** |
+| Template search, 33,060 templates | 2.19 (2.89) | 52.08 (119.72) |
+| Template search, 63,365 templates | 3.41 (3.57) | 190.36 (230.36) |
+| Template search, 242,535 templates | 8.21 (8.69) | 377.09 (404.81) |
 
 ## Repository layout
 
