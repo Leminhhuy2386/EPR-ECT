@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+data/sim_5k_v1.npz
+data/sim_5k_offset.npz
+runs/

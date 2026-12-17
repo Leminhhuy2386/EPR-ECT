@@ -1,0 +1,1837 @@
+[
+    {
+        "old":  "CAC_PHUONG_PHAP_HOAT_DONG_NHU_THE_NAO.md",
+        "new":  "02_giai_thich/CAC_PHUONG_PHAP_HOAT_DONG_NHU_THE_NAO.md",
+        "sha256":  "73edd5dce638822c389d5ddac2b3a724582fb91fd14da659cfae0cc33e326b92"
+    },
+    {
+        "old":  "DOC_BANG_KET_QUA_TUNG_BUOC.md",
+        "new":  "02_giai_thich/DOC_BANG_KET_QUA_TUNG_BUOC.md",
+        "sha256":  "50b722a411978f7c5508dc226462538ee21476e5c8d2d3754cb231324a224a71"
+    },
+    {
+        "old":  "DRAFT_PAPER_INTRODUCTION.md",
+        "new":  "99_luu_tru/ke_hoach_cu/DRAFT_PAPER_INTRODUCTION.md",
+        "sha256":  "d7b840e7618994ee3cde03132253a7874197b2c20cbc3ed5ea21750c622ae2e9"
+    },
+    {
+        "old":  "fem_compact_check.json",
+        "new":  "04_du_lieu/fem_compact_check.json",
+        "sha256":  "ab2de96a6195f65028a0703520c0fc7630d6bb8b370296a61261c4ce18559ae4"
+    },
+    {
+        "old":  "GIAI_THICH_REPORT_VA_CODE_CHI_TIET.md",
+        "new":  "02_giai_thich/GIAI_THICH_REPORT_VA_CODE_CHI_TIET.md",
+        "sha256":  "a531d9ce55bf9608c3cfa282020faa32093fe65ed819d81ddc9b1b6ad6103338"
+    },
+    {
+        "old":  "HINH_GIAI_THICH.html",
+        "new":  "02_giai_thich/HINH_GIAI_THICH.html",
+        "sha256":  "2c53e1e53de6ea339e8e0c573a0530226e173b8e83f05c27b3dbd20c947d315b"
+    },
+    {
+        "old":  "HINH_GIAI_THICH.md",
+        "new":  "02_giai_thich/HINH_GIAI_THICH.md",
+        "sha256":  "ac8b417f3592280a49a5f8e7751a4f112366446ae93d14deccf420beddf5b404"
+    },
+    {
+        "old":  "HINH_GIAI_THICH_TIENG_VIET.pdf",
+        "new":  "02_giai_thich/HINH_GIAI_THICH_TIENG_VIET.pdf",
+        "sha256":  "d94f5eff7c133ec1600538082670eb69edcd182397a2827a952dfff0942923a7"
+    },
+    {
+        "old":  "KET_QUA_DAY_DU_GIAI_THICH_DE_HIEU.md",
+        "new":  "02_giai_thich/KET_QUA_DAY_DU_GIAI_THICH_DE_HIEU.md",
+        "sha256":  "5c1f410ddaf67da206b12f88725fb3d2b392cea578e5c20d36578c38fc80bc2c"
+    },
+    {
+        "old":  "PAPER_OUTLINE_DISCREPANCY_AWARE.md",
+        "new":  "99_luu_tru/ke_hoach_cu/PAPER_OUTLINE_DISCREPANCY_AWARE.md",
+        "sha256":  "65b104d6e9e54e08c8355c5c4fc858089c7b186ae078c67c03fb477323848817"
+    },
+    {
+        "old":  "pinn_ect_report.html",
+        "new":  "03_bao_cao/pinn_ect_report.html",
+        "sha256":  "a854edd5b7816ee80a8cf78e2491ac587fe69cee8d8e9978e92a4c5ba5813a7e"
+    },
+    {
+        "old":  "prereg_sim2real.md",
+        "new":  "04_du_lieu/prereg_sim2real.md",
+        "sha256":  "012dd48eb5bd0e3b91ac0faca042d738d36f9c8efbeeb6b8ee4975eb5301dc8f"
+    },
+    {
+        "old":  "real_baselines.json",
+        "new":  "04_du_lieu/real_baselines.json",
+        "sha256":  "a210181bb9344d165cf863b2af3f4f37a62624a2ee85b60024508cc6be662a89"
+    },
+    {
+        "old":  "real_physics_check.json",
+        "new":  "04_du_lieu/real_physics_check.json",
+        "sha256":  "e6dbfc970b2d2241e82ab3574c0ec8f08b43865198e97e5a0f5069e02361db4b"
+    },
+    {
+        "old":  "real_runs.csv",
+        "new":  "04_du_lieu/real_runs.csv",
+        "sha256":  "3252db8d37e51888725319a3af01deb63fd96bf5641b2ae9571d4da19d94f85a"
+    },
+    {
+        "old":  "RESEARCH_REVIEW_Q1.md",
+        "new":  "99_luu_tru/ke_hoach_cu/RESEARCH_REVIEW_Q1.md",
+        "sha256":  "3909858b2d947ca4408095354c6b8f0138631ecdd33ba63f355861cc4464304c"
+    },
+    {
+        "old":  "results.md",
+        "new":  "03_bao_cao/results.md",
+        "sha256":  "25b1565734282b600287e475af58f4eff2c597b95d060649dbc3518d12b46704"
+    },
+    {
+        "old":  "results_sim2real.md",
+        "new":  "03_bao_cao/results_sim2real.md",
+        "sha256":  "9348a34439c2a8c0b6966249bcdf0928a5cc0a9bb21a6a882e3edc250cc5749c"
+    },
+    {
+        "old":  "sim_label_efficiency.png",
+        "new":  "03_bao_cao/sim_label_efficiency.png",
+        "sha256":  "a06bc3a1e27d87ff7287257d7dcbcb531cb7b4775f1ec81fb436c8cedcfc496c"
+    },
+    {
+        "old":  "sim_runs.csv",
+        "new":  "04_du_lieu/sim_runs.csv",
+        "sha256":  "abba174d1fa218bde064ff2ece22fe2e26672a5164d433b79878106596eda0a0"
+    },
+    {
+        "old":  "figures/data_examples_dark.png",
+        "new":  "03_bao_cao/figures/data_examples_dark.png",
+        "sha256":  "d6440ce881182c712682327d2fc536493cb5a4dc8427cbb3608df1f65a2e99b7"
+    },
+    {
+        "old":  "figures/data_examples_light.png",
+        "new":  "03_bao_cao/figures/data_examples_light.png",
+        "sha256":  "bebe5fd73e889e7ba314b0400b09884e3e3db0c8c3b9f931ad16c79fbf84460d"
+    },
+    {
+        "old":  "figures/depth_dark.png",
+        "new":  "03_bao_cao/figures/depth_dark.png",
+        "sha256":  "728db08d71bd1231630d553e7a0cf9e02a5729837427aa50dba316bc3d81872d"
+    },
+    {
+        "old":  "figures/depth_light.png",
+        "new":  "03_bao_cao/figures/depth_light.png",
+        "sha256":  "2e6f54d5575935a6d699dbc557c0542826fb1716fb3a581132ae19362338ccda"
+    },
+    {
+        "old":  "figures/figure_numbers.json",
+        "new":  "03_bao_cao/figures/figure_numbers.json",
+        "sha256":  "e87dafc2bd20803668ce605499d10e9283ec4d772f9d9265dfdda6227834634b"
+    },
+    {
+        "old":  "figures/forward_fit_dark.png",
+        "new":  "03_bao_cao/figures/forward_fit_dark.png",
+        "sha256":  "a1ea0959785c05d3358d02461616905a0f9d58aae5e7fc2f38d70362d87a8622"
+    },
+    {
+        "old":  "figures/forward_fit_light.png",
+        "new":  "03_bao_cao/figures/forward_fit_light.png",
+        "sha256":  "48242010dc526f2e6769e7812ccbc8db89bc7b5bf3b2f0c57dcb3c1226cef388"
+    },
+    {
+        "old":  "figures/label_efficiency_dark.png",
+        "new":  "03_bao_cao/figures/label_efficiency_dark.png",
+        "sha256":  "c16cf028ae7c1baa05bc32d73a932ab0c5ddc2cddd3f6991fda7db346c9ace9e"
+    },
+    {
+        "old":  "figures/label_efficiency_light.png",
+        "new":  "03_bao_cao/figures/label_efficiency_light.png",
+        "sha256":  "57962fc4dce540cd6d9bed23701ebc683ee85d64f05d3acf49449d28e89bf691"
+    },
+    {
+        "old":  "figures/legacy_vs_new_dark.png",
+        "new":  "03_bao_cao/figures/legacy_vs_new_dark.png",
+        "sha256":  "6548a7b3b5ee66a8c8c4fffa0a28b22dfc48c09ff45c468bb4b86de8d57fa4ce"
+    },
+    {
+        "old":  "figures/legacy_vs_new_light.png",
+        "new":  "03_bao_cao/figures/legacy_vs_new_light.png",
+        "sha256":  "a012361a1d0fe0ba0f5061e5c724750d8c51d0f3b31bc763b6e6156a671ac36c"
+    },
+    {
+        "old":  "figures/per_crack_dark.png",
+        "new":  "03_bao_cao/figures/per_crack_dark.png",
+        "sha256":  "108d7d5115d51df5c204ddd134c9939d250919bcde01fa64a0cc71a5f1106aba"
+    },
+    {
+        "old":  "figures/per_crack_light.png",
+        "new":  "03_bao_cao/figures/per_crack_light.png",
+        "sha256":  "809e3130301d419b04d772243bc32d605a64699a18fae23b30e2732627b34cc8"
+    },
+    {
+        "old":  "figures/physics_demo_dark.png",
+        "new":  "03_bao_cao/figures/physics_demo_dark.png",
+        "sha256":  "9190d4960b0956b4daa8aae5a30e416581ba04d4c4c543b7d1a6f6ead058d95c"
+    },
+    {
+        "old":  "figures/physics_demo_light.png",
+        "new":  "03_bao_cao/figures/physics_demo_light.png",
+        "sha256":  "cd4ffdcbce44f5da855a056750bd91e8ab422fff0f9ecbb66f3163f7739db9bf"
+    },
+    {
+        "old":  "figures/real_results_dark.png",
+        "new":  "03_bao_cao/figures/real_results_dark.png",
+        "sha256":  "37d8ecb7919a24733353f10f472788673c68a22ccbac118612fad6aa508a6d08"
+    },
+    {
+        "old":  "figures/real_results_light.png",
+        "new":  "03_bao_cao/figures/real_results_light.png",
+        "sha256":  "b86ff80598a1424d75a38483e6e58f5bc09bf8132aa4cc7d080256c357b92d6f"
+    },
+    {
+        "old":  "figures/sensor_chain_dark.png",
+        "new":  "03_bao_cao/figures/sensor_chain_dark.png",
+        "sha256":  "faa9e8d1396f96fae86fe433ad04f57afb38c86bb25a53063f47cb22e53db5d5"
+    },
+    {
+        "old":  "figures/sensor_chain_light.png",
+        "new":  "03_bao_cao/figures/sensor_chain_light.png",
+        "sha256":  "1fb1975ae3b9b1ccdb927d4946deafbd897284b7b3e5307e289460709a85fef3"
+    },
+    {
+        "old":  "figures/skin_depth_dark.png",
+        "new":  "03_bao_cao/figures/skin_depth_dark.png",
+        "sha256":  "5110321a9aa296eb5e35991ba8ba6a7f18fb41342256283d398ebbaeedab3053"
+    },
+    {
+        "old":  "figures/skin_depth_light.png",
+        "new":  "03_bao_cao/figures/skin_depth_light.png",
+        "sha256":  "ebded07d97f0af5a0cc2b3afe208fb535a10de94ec418b6ae51a515cc3798273"
+    },
+    {
+        "old":  "figures/training_curves_dark.png",
+        "new":  "03_bao_cao/figures/training_curves_dark.png",
+        "sha256":  "b026d0b505f9f9693cba1b10bfd757b57913f9549c678d8d0888cff7439ef3bb"
+    },
+    {
+        "old":  "figures/training_curves_light.png",
+        "new":  "03_bao_cao/figures/training_curves_light.png",
+        "sha256":  "5cdf4f86a1a823f8e463ab9d823ec529f364620cd26def1549f20b98088367eb"
+    },
+    {
+        "old":  "figures/giai_thich/01_luong_chung.pdf",
+        "new":  "02_giai_thich/hinh/01_luong_chung.pdf",
+        "sha256":  "b0279717c3a1b9f93a0a835943ee47575bd526130efd0e406fee799ca6fefda2"
+    },
+    {
+        "old":  "figures/giai_thich/01_luong_chung.png",
+        "new":  "02_giai_thich/hinh/01_luong_chung.png",
+        "sha256":  "a0e88c686d1378f121e16430058883af6e07a34b8f06361eeee3a615bdeffcac"
+    },
+    {
+        "old":  "figures/giai_thich/01_luong_chung.svg",
+        "new":  "02_giai_thich/hinh/01_luong_chung.svg",
+        "sha256":  "918819103f824744941e704fb2b4b1236242ccf85b5d3d4432e13d0687889e49"
+    },
+    {
+        "old":  "figures/giai_thich/02_nam_cach_hoc.pdf",
+        "new":  "02_giai_thich/hinh/02_nam_cach_hoc.pdf",
+        "sha256":  "c87bc666147114a425cde244f0e17a219324bab3e7338119317ad355914e7448"
+    },
+    {
+        "old":  "figures/giai_thich/02_nam_cach_hoc.png",
+        "new":  "02_giai_thich/hinh/02_nam_cach_hoc.png",
+        "sha256":  "ae3a74a06bf2527b3ce646133591f2ec65a60acfc51687733cfe31f932af7d23"
+    },
+    {
+        "old":  "figures/giai_thich/02_nam_cach_hoc.svg",
+        "new":  "02_giai_thich/hinh/02_nam_cach_hoc.svg",
+        "sha256":  "fc954dc691120f62055bafe12de24d3b21f9d98a0906cc00cf4d1932c6e7a69d"
+    },
+    {
+        "old":  "figures/giai_thich/03_tin_hieu_do_that.pdf",
+        "new":  "02_giai_thich/hinh/03_tin_hieu_do_that.pdf",
+        "sha256":  "f7140d34edbab5c6dbd40ccb136f7bf064edf5d7fa715b8962ace94788d703c4"
+    },
+    {
+        "old":  "figures/giai_thich/03_tin_hieu_do_that.png",
+        "new":  "02_giai_thich/hinh/03_tin_hieu_do_that.png",
+        "sha256":  "7a6debed940b00dd1f7aef0b075e3cbca8b1e04bac589cd3774f658284cdea94"
+    },
+    {
+        "old":  "figures/giai_thich/03_tin_hieu_do_that.svg",
+        "new":  "02_giai_thich/hinh/03_tin_hieu_do_that.svg",
+        "sha256":  "8b1ad7742989f6449a1a7b0ae9a66ce60b23361f806ae6eb461af74a25bf5a94"
+    },
+    {
+        "old":  "figures/giai_thich/04_do_khop_tin_hieu.pdf",
+        "new":  "02_giai_thich/hinh/04_do_khop_tin_hieu.pdf",
+        "sha256":  "db24a0960b041c1de1b2f858676ce3b42b72fd3ba51829fbdf3b2ff15b6efbeb"
+    },
+    {
+        "old":  "figures/giai_thich/04_do_khop_tin_hieu.png",
+        "new":  "02_giai_thich/hinh/04_do_khop_tin_hieu.png",
+        "sha256":  "7d88b0a079e80dfc8ecbcd4873f12106165f4ad437079991f6af8453d37b0400"
+    },
+    {
+        "old":  "figures/giai_thich/04_do_khop_tin_hieu.svg",
+        "new":  "02_giai_thich/hinh/04_do_khop_tin_hieu.svg",
+        "sha256":  "bf401d518134d6bbbbbd2f2daaf6fe5a5ebb9b3a596f6adc2aaed2b2b8a9f54a"
+    },
+    {
+        "old":  "figures/giai_thich/05_bo_tri_cam_bien.pdf",
+        "new":  "02_giai_thich/hinh/05_bo_tri_cam_bien.pdf",
+        "sha256":  "0e24a65fb6e09bf04688a68065c08168e2dd29e9808839ef781e2e35146b0092"
+    },
+    {
+        "old":  "figures/giai_thich/05_bo_tri_cam_bien.png",
+        "new":  "02_giai_thich/hinh/05_bo_tri_cam_bien.png",
+        "sha256":  "75896540082addc3220cd44060ee417bdcd0a0b3633e4c581d5a12d1bd12b752"
+    },
+    {
+        "old":  "figures/giai_thich/05_bo_tri_cam_bien.svg",
+        "new":  "02_giai_thich/hinh/05_bo_tri_cam_bien.svg",
+        "sha256":  "3ec0d371797a6af291e7c8c797dde5680c249cf174421942856ca42b92d2dae6"
+    },
+    {
+        "old":  "figures/giai_thich/06_nam_hinh_dang.pdf",
+        "new":  "02_giai_thich/hinh/06_nam_hinh_dang.pdf",
+        "sha256":  "2bbe1d8d4c4f3d765da7ac49bd20d01458afd3e3a1cc819ef983334fb26032ff"
+    },
+    {
+        "old":  "figures/giai_thich/06_nam_hinh_dang.png",
+        "new":  "02_giai_thich/hinh/06_nam_hinh_dang.png",
+        "sha256":  "56d4d8728ec90331d11e7ebe1ad09945ae55dcad5114b35aeda6eee0827439a4"
+    },
+    {
+        "old":  "figures/giai_thich/06_nam_hinh_dang.svg",
+        "new":  "02_giai_thich/hinh/06_nam_hinh_dang.svg",
+        "sha256":  "20b9bd8b29e75f80c8a87195c9e7a243e5bb6545bbb68f3a4a847ee3cbad209c"
+    },
+    {
+        "old":  "figures/giai_thich/07_chuoi_mo_phong.pdf",
+        "new":  "02_giai_thich/hinh/07_chuoi_mo_phong.pdf",
+        "sha256":  "9bf15dabe9bc55f92a79b7348d2fa6d85a1b0092f71ee2dcde4971c1ef1713c5"
+    },
+    {
+        "old":  "figures/giai_thich/07_chuoi_mo_phong.png",
+        "new":  "02_giai_thich/hinh/07_chuoi_mo_phong.png",
+        "sha256":  "754d6e015ab2c4488cc9095f21f059d43cf6beaf93eb6d5e8868f4b6217cb655"
+    },
+    {
+        "old":  "figures/giai_thich/07_chuoi_mo_phong.svg",
+        "new":  "02_giai_thich/hinh/07_chuoi_mo_phong.svg",
+        "sha256":  "7e0de2327da4c32c61e03085665e27f3b1258a5c500a02cdb65b22a7408e6d66"
+    },
+    {
+        "old":  "figures/giai_thich/08_hai_kenh_dau_vao.pdf",
+        "new":  "02_giai_thich/hinh/08_hai_kenh_dau_vao.pdf",
+        "sha256":  "3238e4b9e8a2e01c659543499f31ad0074716e40b8beba79a667a1000ecb208d"
+    },
+    {
+        "old":  "figures/giai_thich/08_hai_kenh_dau_vao.png",
+        "new":  "02_giai_thich/hinh/08_hai_kenh_dau_vao.png",
+        "sha256":  "8e076e3654d1c96ac5e7781ce10d05f6ee04ddfa6962481004ac17d70d82ed76"
+    },
+    {
+        "old":  "figures/giai_thich/08_hai_kenh_dau_vao.svg",
+        "new":  "02_giai_thich/hinh/08_hai_kenh_dau_vao.svg",
+        "sha256":  "1379c8e798265f89fa7dc327d5a206043e7e5654c882677543d9a6c9f3c84f87"
+    },
+    {
+        "old":  "figures/giai_thich/09_suy_giam_theo_do_sau.pdf",
+        "new":  "02_giai_thich/hinh/09_suy_giam_theo_do_sau.pdf",
+        "sha256":  "3aabe7f06ec076f9b06d12d799768df679adda57fdde2ab7906ffa1235a09178"
+    },
+    {
+        "old":  "figures/giai_thich/09_suy_giam_theo_do_sau.png",
+        "new":  "02_giai_thich/hinh/09_suy_giam_theo_do_sau.png",
+        "sha256":  "69cb2d46d42acd3114b3df1d1d0849243b187354a70e54c6819d0e0ea29d9bd6"
+    },
+    {
+        "old":  "figures/giai_thich/09_suy_giam_theo_do_sau.svg",
+        "new":  "02_giai_thich/hinh/09_suy_giam_theo_do_sau.svg",
+        "sha256":  "f2f2446d74230a95fe9fe28ee26edd44c153bcb66fa7f8f989bb54352dfc5d71"
+    },
+    {
+        "old":  "figures/giai_thich/10_cau_truc_cnn.pdf",
+        "new":  "02_giai_thich/hinh/10_cau_truc_cnn.pdf",
+        "sha256":  "a7b5cc8e7a7d0478c4f3510a5e74a3bf499ea52bf72e0516972f7d18e7b2dc77"
+    },
+    {
+        "old":  "figures/giai_thich/10_cau_truc_cnn.png",
+        "new":  "02_giai_thich/hinh/10_cau_truc_cnn.png",
+        "sha256":  "c9cfc1611ac24c51c2e9404837492e09e9d4a63aced239e3e210db3f5cc3de49"
+    },
+    {
+        "old":  "figures/giai_thich/10_cau_truc_cnn.svg",
+        "new":  "02_giai_thich/hinh/10_cau_truc_cnn.svg",
+        "sha256":  "a8823130540f17a217fa141f44117e1ccba27a3058620ad4feccf230307ec37b"
+    },
+    {
+        "old":  "figures/giai_thich/11_vat_ly_nam_gia_thuyet.pdf",
+        "new":  "02_giai_thich/hinh/11_vat_ly_nam_gia_thuyet.pdf",
+        "sha256":  "3952c28637002b86d21724ef08e995d3164c48b4bf4b85c220876bc58f275dc7"
+    },
+    {
+        "old":  "figures/giai_thich/11_vat_ly_nam_gia_thuyet.png",
+        "new":  "02_giai_thich/hinh/11_vat_ly_nam_gia_thuyet.png",
+        "sha256":  "442709f3021b957c37b71673d482e6225efd25e50a8abc2852b61364aa67573b"
+    },
+    {
+        "old":  "figures/giai_thich/11_vat_ly_nam_gia_thuyet.svg",
+        "new":  "02_giai_thich/hinh/11_vat_ly_nam_gia_thuyet.svg",
+        "sha256":  "6c54be48ab84bd1246a9a95443c28d88207584071325b3e251a9e52c2162b1e1"
+    },
+    {
+        "old":  "figures/giai_thich/12_qua_trinh_hoc.pdf",
+        "new":  "02_giai_thich/hinh/12_qua_trinh_hoc.pdf",
+        "sha256":  "c712ff8a834ae71105168c93de4e9c9c8ef1989d3d49184bee3166287881c1f4"
+    },
+    {
+        "old":  "figures/giai_thich/12_qua_trinh_hoc.png",
+        "new":  "02_giai_thich/hinh/12_qua_trinh_hoc.png",
+        "sha256":  "5da7e68326c62b50f5b1eebbbcda69c502240fc6c40c482ad84c2dc1bd7246e7"
+    },
+    {
+        "old":  "figures/giai_thich/12_qua_trinh_hoc.svg",
+        "new":  "02_giai_thich/hinh/12_qua_trinh_hoc.svg",
+        "sha256":  "065180303cd3c2963646df0f5cf10c416f5eb0deed5378b31660000a4820387c"
+    },
+    {
+        "old":  "figures/giai_thich/13_ket_qua_theo_so_nhan.pdf",
+        "new":  "02_giai_thich/hinh/13_ket_qua_theo_so_nhan.pdf",
+        "sha256":  "22c3b6637af2bf27a24141b2941183e5502344642e7ab2ab1e44f613e5d6b8cc"
+    },
+    {
+        "old":  "figures/giai_thich/13_ket_qua_theo_so_nhan.png",
+        "new":  "02_giai_thich/hinh/13_ket_qua_theo_so_nhan.png",
+        "sha256":  "37473fa5a0eff56cb1682f5be70300547f7c0581fa757981ba826897620943ca"
+    },
+    {
+        "old":  "figures/giai_thich/13_ket_qua_theo_so_nhan.svg",
+        "new":  "02_giai_thich/hinh/13_ket_qua_theo_so_nhan.svg",
+        "sha256":  "6970b8d50c1c158128f715f7a1705efab54a243ec1e6ad358853dbc68d942fcf"
+    },
+    {
+        "old":  "figures/giai_thich/14_so_sanh_nam_nhanh.pdf",
+        "new":  "02_giai_thich/hinh/14_so_sanh_nam_nhanh.pdf",
+        "sha256":  "99b4dafd2d9b8fc8df865c6a95931a16f0796174d78ec259da5b402832a210b5"
+    },
+    {
+        "old":  "figures/giai_thich/14_so_sanh_nam_nhanh.png",
+        "new":  "02_giai_thich/hinh/14_so_sanh_nam_nhanh.png",
+        "sha256":  "4660306e9693e5ef049b605bf8383df8122478afaa7711a8bd64d58abecfb9d0"
+    },
+    {
+        "old":  "figures/giai_thich/14_so_sanh_nam_nhanh.svg",
+        "new":  "02_giai_thich/hinh/14_so_sanh_nam_nhanh.svg",
+        "sha256":  "a392fe5ed7328a4f558c1ba6fbcf6c84e85dc4f6e3231ddd56db1cde5717be33"
+    },
+    {
+        "old":  "figures/giai_thich/15_chia_du_lieu_that.pdf",
+        "new":  "02_giai_thich/hinh/15_chia_du_lieu_that.pdf",
+        "sha256":  "3c97390a6ddc852d99351ad5b53ea059aa7c729ea50dbda9edd0ecd93d69ae31"
+    },
+    {
+        "old":  "figures/giai_thich/15_chia_du_lieu_that.png",
+        "new":  "02_giai_thich/hinh/15_chia_du_lieu_that.png",
+        "sha256":  "323db2b93a16e1a35aa61a74187a4bdace5f5ba754bc45e5e3842e112d2e76d7"
+    },
+    {
+        "old":  "figures/giai_thich/15_chia_du_lieu_that.svg",
+        "new":  "02_giai_thich/hinh/15_chia_du_lieu_that.svg",
+        "sha256":  "b63b5bbead619c750f79ab9202a2dec34bd72cd95371bff2717a07688b5d3fa8"
+    },
+    {
+        "old":  "figures/giai_thich/16_ket_qua_do_that.pdf",
+        "new":  "02_giai_thich/hinh/16_ket_qua_do_that.pdf",
+        "sha256":  "ecca90b7bcb1408a17d1b368e2cfea011b26a5782278194a301a8ce5a9389e2d"
+    },
+    {
+        "old":  "figures/giai_thich/16_ket_qua_do_that.png",
+        "new":  "02_giai_thich/hinh/16_ket_qua_do_that.png",
+        "sha256":  "075bcb7cdf2010e7f5b13820c3fb7e14a6a2504690a60b3e5e3fb783e8ce403e"
+    },
+    {
+        "old":  "figures/giai_thich/16_ket_qua_do_that.svg",
+        "new":  "02_giai_thich/hinh/16_ket_qua_do_that.svg",
+        "sha256":  "a30c978d3c32b23a70bab296f9c8f2c8c2e0b2ba8a31d6fd9b1251cdc348ab09"
+    },
+    {
+        "old":  "figures/giai_thich/17_ket_qua_tung_vet.pdf",
+        "new":  "02_giai_thich/hinh/17_ket_qua_tung_vet.pdf",
+        "sha256":  "45b5882ea4f6150092bc96973efa05df886d63b5b2dbd7e62a305e950689ab55"
+    },
+    {
+        "old":  "figures/giai_thich/17_ket_qua_tung_vet.png",
+        "new":  "02_giai_thich/hinh/17_ket_qua_tung_vet.png",
+        "sha256":  "b5e307eb76e363accf63861d5adac38521b924af305116cd379e881e5c132861"
+    },
+    {
+        "old":  "figures/giai_thich/17_ket_qua_tung_vet.svg",
+        "new":  "02_giai_thich/hinh/17_ket_qua_tung_vet.svg",
+        "sha256":  "ef0688a070988046027d0faba96211b1a1b68561d425c03e97e33b7d440a8404"
+    },
+    {
+        "old":  "figures/giai_thich/18_do_sau_du_doan.pdf",
+        "new":  "02_giai_thich/hinh/18_do_sau_du_doan.pdf",
+        "sha256":  "009d9c55a2ac5c96d7176817325aebe634ce719fe881d1c7d2e6799804d4c72d"
+    },
+    {
+        "old":  "figures/giai_thich/18_do_sau_du_doan.png",
+        "new":  "02_giai_thich/hinh/18_do_sau_du_doan.png",
+        "sha256":  "e8d72f0c211f1dd2f91c5a69a3c39fcf93b602aa7b676ca819467d5170ca21ba"
+    },
+    {
+        "old":  "figures/giai_thich/18_do_sau_du_doan.svg",
+        "new":  "02_giai_thich/hinh/18_do_sau_du_doan.svg",
+        "sha256":  "ace751aa5b4853582450ae97ca211c3797c6e3f2c4813ee8fb5179bbffed5607"
+    },
+    {
+        "old":  "figures/giai_thich/19_tu_gan_nhan.pdf",
+        "new":  "02_giai_thich/hinh/19_tu_gan_nhan.pdf",
+        "sha256":  "4b2f97335607da36ce14a0530ccb0a0456d7b6fabf8ad2ece75a705697b90590"
+    },
+    {
+        "old":  "figures/giai_thich/19_tu_gan_nhan.png",
+        "new":  "02_giai_thich/hinh/19_tu_gan_nhan.png",
+        "sha256":  "0db1df088cddb3ecb825178ff4d18f3b2509c7642b6075a226302980bfd414b7"
+    },
+    {
+        "old":  "figures/giai_thich/19_tu_gan_nhan.svg",
+        "new":  "02_giai_thich/hinh/19_tu_gan_nhan.svg",
+        "sha256":  "444decb5d72202cb61ff4a0471a18986ca88f423a01817e29cbe757e3a2fcb09"
+    },
+    {
+        "old":  "figures/giai_thich/20_vat_ly_va_nhieu.pdf",
+        "new":  "02_giai_thich/hinh/20_vat_ly_va_nhieu.pdf",
+        "sha256":  "19499d2e645ec54f8b73210eac34ce6a7e27472f8499f6ad55c9449c4fd30751"
+    },
+    {
+        "old":  "figures/giai_thich/20_vat_ly_va_nhieu.png",
+        "new":  "02_giai_thich/hinh/20_vat_ly_va_nhieu.png",
+        "sha256":  "d8846fe927f137e32516307339af9270fe048a620767c4cd2503b83ed9bba157"
+    },
+    {
+        "old":  "figures/giai_thich/20_vat_ly_va_nhieu.svg",
+        "new":  "02_giai_thich/hinh/20_vat_ly_va_nhieu.svg",
+        "sha256":  "44dbfe18d74980f69e0f099edcaeb70459be4a176da8d39990eb7d7ee038dde8"
+    },
+    {
+        "old":  "figures/giai_thich/21_hai_giai_doan_fem.pdf",
+        "new":  "02_giai_thich/hinh/21_hai_giai_doan_fem.pdf",
+        "sha256":  "64e17af1292118e4d92b6981c89c5a32a57cb52a96976851f903aa8a34571417"
+    },
+    {
+        "old":  "figures/giai_thich/21_hai_giai_doan_fem.png",
+        "new":  "02_giai_thich/hinh/21_hai_giai_doan_fem.png",
+        "sha256":  "c3d7642a57a6a31efae20f052a7e35f9162ad9e5e59bb3dc7c8c5af30b068b4c"
+    },
+    {
+        "old":  "figures/giai_thich/21_hai_giai_doan_fem.svg",
+        "new":  "02_giai_thich/hinh/21_hai_giai_doan_fem.svg",
+        "sha256":  "805d8eaf86f991d7acc83d1b90f0682d4de7178acb96d5067f24e0da411e2a02"
+    },
+    {
+        "old":  "figures/giai_thich/manifest.json",
+        "new":  "02_giai_thich/hinh/manifest.json",
+        "sha256":  "6d0b39ec3a0fb146a0d27db25a453f03ea099a5ae779a347c7e833ef32fa0bc1"
+    },
+    {
+        "old":  "ieee_draft/arch-preview-3.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/arch-preview-3.png",
+        "sha256":  "8ecb2f974b2f7dd8bec9f2d0afcf5e044ff7c035c003f1ca95c1106b9447acd0"
+    },
+    {
+        "old":  "ieee_draft/arch-preview-4.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/arch-preview-4.png",
+        "sha256":  "566aa28504bd8a135e5d90e3401642f854f1b3e4d66008715d67a864e50f3d8b"
+    },
+    {
+        "old":  "ieee_draft/architecture-page-4.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/architecture-page-4.png",
+        "sha256":  "bab3885ed78973382bce45d87381b4ca3a196d38d72b1dd505cb972d16698b55"
+    },
+    {
+        "old":  "ieee_draft/bib-output.txt",
+        "new":  "01_paper/build/latex/bib-output.txt",
+        "sha256":  "23c1da4ea3dd18a6ac8e532b90365222f69d3c3d2d52cd4d712d5a4dda7c5a73"
+    },
+    {
+        "old":  "ieee_draft/bib-vi-output.txt",
+        "new":  "01_paper/build/latex/bib-vi-output.txt",
+        "sha256":  "bf7d6ae00ed6f516b0ce4a9c78ac44b8da40071f8c05dedb4530d3ecab3b5528"
+    },
+    {
+        "old":  "ieee_draft/build-main-output.txt",
+        "new":  "01_paper/build/latex/build-main-output.txt",
+        "sha256":  "161d6da82298a4a786675af2e4d3196212fe892f430cb05040582757960bcaa3"
+    },
+    {
+        "old":  "ieee_draft/build-main_vi_figures-output.txt",
+        "new":  "01_paper/build/latex/build-main_vi_figures-output.txt",
+        "sha256":  "0206aca4149573d10c0093f14a2380ae22489e520a2e891175b4c76a8986a78a"
+    },
+    {
+        "old":  "ieee_draft/build-output.txt",
+        "new":  "01_paper/build/latex/build-output.txt",
+        "sha256":  "86f700710de1532171c81cde589e7b4494c2ed2b5c612eae2995da74b09f137a"
+    },
+    {
+        "old":  "ieee_draft/build-vi-output.txt",
+        "new":  "01_paper/build/latex/build-vi-output.txt",
+        "sha256":  "085ff7c14c12283cac947f9295d943ba567fe53618406dedfd7a9c11674b61a0"
+    },
+    {
+        "old":  "ieee_draft/build_paper_assets.py",
+        "new":  "01_paper/build_paper_assets.py",
+        "sha256":  "5edabc4d113eab805e0ef2d7c23eb846d35004c7eeaa4e26852f593f2bef864e"
+    },
+    {
+        "old":  "ieee_draft/build_paper_diagrams.py",
+        "new":  "01_paper/build_paper_diagrams.py",
+        "sha256":  "cf47e81021752e8980a0def61895153f80a3a3ab6bb50482a9700f9771eff939"
+    },
+    {
+        "old":  "ieee_draft/FIGURE_ARCHITECTURE_VI.md",
+        "new":  "01_paper/FIGURE_ARCHITECTURE_VI.md",
+        "sha256":  "9565df3c71233401f9e2250beb1765106c3280b101472a9be97f9bb0b3e78826"
+    },
+    {
+        "old":  "ieee_draft/IEEEtran.cls",
+        "new":  "01_paper/IEEEtran.cls",
+        "sha256":  "c972aca108fda004c3514d63658e02816da2e54d9a1451e870b9bd970e003f55"
+    },
+    {
+        "old":  "ieee_draft/main.aux",
+        "new":  "01_paper/build/latex/main.aux",
+        "sha256":  "55eb82d1cb9ecd5d667ad1e673f4ee33c7f39ffa8a605def460b3d7977271b79"
+    },
+    {
+        "old":  "ieee_draft/main.bbl",
+        "new":  "01_paper/build/latex/main.bbl",
+        "sha256":  "6c997edc5cd96894bb1cbc6203e775fee00a9c290dfe4aa1fad07bb91a448b56"
+    },
+    {
+        "old":  "ieee_draft/main.blg",
+        "new":  "01_paper/build/latex/main.blg",
+        "sha256":  "179bb7777053d59a3d362ec975530b0c1eaa429b7d78813db3aa86dfb64f72c2"
+    },
+    {
+        "old":  "ieee_draft/main.log",
+        "new":  "01_paper/build/latex/main.log",
+        "sha256":  "3c500086efb18454c963297110cb4f99922a7e7d9477517f62cfe91ad587002c"
+    },
+    {
+        "old":  "ieee_draft/main.out",
+        "new":  "01_paper/build/latex/main.out",
+        "sha256":  "4b88289b96d543c40aaf2a99d1574537fc48e84ee84235e03e7c55068e6c86ba"
+    },
+    {
+        "old":  "ieee_draft/main.pdf",
+        "new":  "01_paper/main.pdf",
+        "sha256":  "fa62e633f383d25d70d8d7c97557e651ecd0eb6ea666b8b2da61e342e20d8554"
+    },
+    {
+        "old":  "ieee_draft/main.tex",
+        "new":  "01_paper/main.tex",
+        "sha256":  "994e0ce04d840c06b06effcddf065e60748bca3f2b11f8de9df3d9dea3fc2d8c"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.aux",
+        "new":  "01_paper/build/latex/main_vi_figures.aux",
+        "sha256":  "8fda95d00fd1026c888142ca6aebe70994b50d931c1d96e429dcbbedc56a9d5e"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.bbl",
+        "new":  "01_paper/build/latex/main_vi_figures.bbl",
+        "sha256":  "6c997edc5cd96894bb1cbc6203e775fee00a9c290dfe4aa1fad07bb91a448b56"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.blg",
+        "new":  "01_paper/build/latex/main_vi_figures.blg",
+        "sha256":  "779b41a597c7e6a47e68b68b4dcad718f77a6b2245cc7a30a4f2c3aa73153a21"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.log",
+        "new":  "01_paper/build/latex/main_vi_figures.log",
+        "sha256":  "926d20a91ea802a0e5ea9196e31d0949148ad327eaf6cd0b99566438a149b829"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.out",
+        "new":  "01_paper/build/latex/main_vi_figures.out",
+        "sha256":  "4b88289b96d543c40aaf2a99d1574537fc48e84ee84235e03e7c55068e6c86ba"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.pdf",
+        "new":  "01_paper/main_vi_figures.pdf",
+        "sha256":  "b5c1b8064b734548dc32d9885e66f2e9aec8ed025bd3feba4dc6d8eb597bfe1a"
+    },
+    {
+        "old":  "ieee_draft/main_vi_figures.tex",
+        "new":  "01_paper/main_vi_figures.tex",
+        "sha256":  "eab19733b32d391b04f71a61819cc32b2e1163483afe99a5bc8cbeb6dd58b8bf"
+    },
+    {
+        "old":  "ieee_draft/package_paper.py",
+        "new":  "01_paper/package_paper.py",
+        "sha256":  "092b219325888cdfbe071593e78b38ac9b57dfbe9c518bb7d6b5996d5b58384c"
+    },
+    {
+        "old":  "ieee_draft/PAPER_EXPLANATION_VI.md",
+        "new":  "01_paper/PAPER_EXPLANATION_VI.md",
+        "sha256":  "eda3bec8675cbd6c52ec0c882d55c96ba5e4cdb54ee39862d57937f18a88b298"
+    },
+    {
+        "old":  "ieee_draft/paper_ieee_source.zip",
+        "new":  "01_paper/paper_ieee_source.zip",
+        "sha256":  "185b25b474f23b9471ea7109c673121541a5c65843e0f19d85cacc5817f6edcc"
+    },
+    {
+        "old":  "ieee_draft/README_VI.md",
+        "new":  "01_paper/README_VI.md",
+        "sha256":  "25882c420d74f270caf1470d1500a4a0fca14b46b54c7d092caee4be2b5598ec"
+    },
+    {
+        "old":  "ieee_draft/references.bib",
+        "new":  "01_paper/references.bib",
+        "sha256":  "2697c94b053826e391334edc1034f98bb353d7c3123834555aa6fa2352807f07"
+    },
+    {
+        "old":  "ieee_draft/evidence/dipole_runs.csv",
+        "new":  "01_paper/evidence/dipole_runs.csv",
+        "sha256":  "3bc6322f9e188b7e824fdb91a51aa3e4cc9aff1d6e8e42df8420f6839bd56b48"
+    },
+    {
+        "old":  "ieee_draft/evidence/dipole_summary.csv",
+        "new":  "01_paper/evidence/dipole_summary.csv",
+        "sha256":  "910f9ad9f9b90850f51b7a5d876e2874d6df571d5da18a9a1257985adbdc3e97"
+    },
+    {
+        "old":  "ieee_draft/evidence/fem_runs.csv",
+        "new":  "01_paper/evidence/fem_runs.csv",
+        "sha256":  "1ee4e6f00f998d730a1f5f93cebfed2b2df485ca0553ae677c84cb79b410fe9e"
+    },
+    {
+        "old":  "ieee_draft/evidence/fem_summary.csv",
+        "new":  "01_paper/evidence/fem_summary.csv",
+        "sha256":  "3c4074e5a3e00407732442a19f24e972f36ffc0f3b3e7d3c39b756643c00423f"
+    },
+    {
+        "old":  "ieee_draft/evidence/manifest.json",
+        "new":  "01_paper/evidence/manifest.json",
+        "sha256":  "b7448f8d37e2eca79847525b1eaff9be7eb9c8348ba50553e8af0a803e6e48c8"
+    },
+    {
+        "old":  "ieee_draft/evidence/real_runs.csv",
+        "new":  "01_paper/evidence/real_runs.csv",
+        "sha256":  "dff2432500570c4191312a00afb83ee89fb3aafe1de3a2cf77b5279f589bce64"
+    },
+    {
+        "old":  "ieee_draft/evidence/real_specimens.csv",
+        "new":  "01_paper/evidence/real_specimens.csv",
+        "sha256":  "5844b4ff58cc55bbb2616af113505a2705e1c74dfb70657a791d255e10846d0c"
+    },
+    {
+        "old":  "ieee_draft/evidence/real_summary.csv",
+        "new":  "01_paper/evidence/real_summary.csv",
+        "sha256":  "4b7eb174e8d1eabf62f9d15a1e178afe97b6218276be23c783384031bde184dc"
+    },
+    {
+        "old":  "ieee_draft/evidence/template_adaptation.json",
+        "new":  "01_paper/evidence/template_adaptation.json",
+        "sha256":  "90180c9c3af79e93679c809534bf392cbb4af0302efcff2fd411025e735115c5"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture-build.txt",
+        "new":  "01_paper/build/architecture/architecture-build.txt",
+        "sha256":  "f2a3611ef6d4c4b19ec494fe06b28dc826183ea4e54e0ce68eb5bdb588fc27fe"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture.aux",
+        "new":  "01_paper/build/architecture/architecture.aux",
+        "sha256":  "fbabe80c887f95a1ede6847f22dd91b380bda9d17ae8bfaa72e1741b16aa41e9"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture.log",
+        "new":  "01_paper/build/architecture/architecture.log",
+        "sha256":  "a300fdc8d7244be9aa206df6b40621630c34143a15ac827020bc0e7242d688c3"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture.pdf",
+        "new":  "01_paper/figures/architecture.pdf",
+        "sha256":  "d88ff8e2bce38085ae63d8ea1144c68bc5e046a053656fff783199a35725df24"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture.png",
+        "new":  "01_paper/figures/architecture.png",
+        "sha256":  "eb74ef3322b7dcc3a95ad91fd4241735aa16e4f33a15cdbd61ca8ecd40c14b1d"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture.tex",
+        "new":  "01_paper/figures/architecture.tex",
+        "sha256":  "71b77540f48f1340fb7afaafdf6f75aefa7a2ad2b5f955b6956bdfc6d9f6532c"
+    },
+    {
+        "old":  "ieee_draft/figures/architecture.tikz",
+        "new":  "01_paper/figures/architecture.tikz",
+        "sha256":  "2f3c4c5e20e487fc476797023d2fb8329bb502aa2f99f28026d847cc1d3a1331"
+    },
+    {
+        "old":  "ieee_draft/figures/diagram_checks.json",
+        "new":  "01_paper/figures/diagram_checks.json",
+        "sha256":  "adf91332eb0cf8071d7a3fd4827654916ff70175a3a17b7b65add86bf2cab0d3"
+    },
+    {
+        "old":  "ieee_draft/figures/dipole_learning.pdf",
+        "new":  "01_paper/figures/dipole_learning.pdf",
+        "sha256":  "684cd6ca49f1f5675a840e7aed95a29ce34816ff14aed8931f0afb95178d3b4e"
+    },
+    {
+        "old":  "ieee_draft/figures/dipole_learning.png",
+        "new":  "01_paper/figures/dipole_learning.png",
+        "sha256":  "2e384aaacccd2838b7f0d64f8c404e08098eb5a436d7d2279d589fcac238dc09"
+    },
+    {
+        "old":  "ieee_draft/figures/dipole_learning.svg",
+        "new":  "01_paper/figures/dipole_learning.svg",
+        "sha256":  "a239722d933a03d3551bcbe716a17cc30068569d0ceca9d71d90e290d76dd466"
+    },
+    {
+        "old":  "ieee_draft/figures/fem_real_tradeoff.pdf",
+        "new":  "01_paper/figures/fem_real_tradeoff.pdf",
+        "sha256":  "0a8dfd17513024b22c54e818c5b89a8ba492d902855f3e210a31e3f8110a1a0c"
+    },
+    {
+        "old":  "ieee_draft/figures/fem_real_tradeoff.png",
+        "new":  "01_paper/figures/fem_real_tradeoff.png",
+        "sha256":  "16ff96e5b43a003c08b419bebdf8cd309bd39333ec293b91be5e18cc64d3cb59"
+    },
+    {
+        "old":  "ieee_draft/figures/fem_real_tradeoff.svg",
+        "new":  "01_paper/figures/fem_real_tradeoff.svg",
+        "sha256":  "8a2f1e8f05358b31be1479c0182bae3a5ccc7c0da44dc539ff3104d45497dd98"
+    },
+    {
+        "old":  "ieee_draft/figures/measured_examples.pdf",
+        "new":  "01_paper/figures/measured_examples.pdf",
+        "sha256":  "0c0a8c315ff6edccf9a379c2d90fdb58bca6204463327e9c0d0dbbf57d2e6308"
+    },
+    {
+        "old":  "ieee_draft/figures/measured_examples.png",
+        "new":  "01_paper/figures/measured_examples.png",
+        "sha256":  "821858ba18b0b1f9fa7bbfe333e6b0bd6b87a3546ec8b1d2371feffbef31219d"
+    },
+    {
+        "old":  "ieee_draft/figures/measured_examples.svg",
+        "new":  "01_paper/figures/measured_examples.svg",
+        "sha256":  "2f0c5387689669bb61fc2d621eee0b51cea06857f250a8b632b987d20ded8c8d"
+    },
+    {
+        "old":  "ieee_draft/figures/physics_flow.pdf",
+        "new":  "01_paper/figures/physics_flow.pdf",
+        "sha256":  "017f76c711bcc907ce246a188ed1f79f97658701c92939fa49c8fc9cd7a6e1b9"
+    },
+    {
+        "old":  "ieee_draft/figures/physics_flow.png",
+        "new":  "01_paper/figures/physics_flow.png",
+        "sha256":  "7f5a925f71ebcd68b6c99b4b86a77105b604548a2d87a257b153334555e7fc72"
+    },
+    {
+        "old":  "ieee_draft/figures/physics_flow.svg",
+        "new":  "01_paper/figures/physics_flow.svg",
+        "sha256":  "b282c3c625161d3848511bc02ec8da663ab50bab96c23557508a45ec49af7265"
+    },
+    {
+        "old":  "ieee_draft/figures/training_paths.pdf",
+        "new":  "01_paper/figures/training_paths.pdf",
+        "sha256":  "3db3a79eb791feb592f78264510403df28b85e102637dbe64ef5b387161829df"
+    },
+    {
+        "old":  "ieee_draft/figures/training_paths.png",
+        "new":  "01_paper/figures/training_paths.png",
+        "sha256":  "402ffcd9ed022bfad86a1b1546e76404b4210aa7f058faff926580db18e4e2b8"
+    },
+    {
+        "old":  "ieee_draft/figures/training_paths.svg",
+        "new":  "01_paper/figures/training_paths.svg",
+        "sha256":  "02c2c9cb90e317d474ee3044d791e3b7c60be2515bcb38cf6db6fbba0a7fb7d8"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/architecture.pdf",
+        "new":  "01_paper/figures/vi/architecture.pdf",
+        "sha256":  "5132b6d2cfcd3000b5d63bbc81abe41b985b426ed2b52435cf50827a24e1c540"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/architecture.png",
+        "new":  "01_paper/figures/vi/architecture.png",
+        "sha256":  "cff062fa07928ffe46b6416ab06d3d435473142eb03ec71b4a551806b294410f"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/architecture.svg",
+        "new":  "01_paper/figures/vi/architecture.svg",
+        "sha256":  "53d179135e955e8a41d1eacb7227dab08729ba3caa87bcb2753ac291de358c67"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/dipole_learning.pdf",
+        "new":  "01_paper/figures/vi/dipole_learning.pdf",
+        "sha256":  "10bc2bb93883a0a94382403b1f89e3880e3a38b1930002931285efa67c8b238d"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/dipole_learning.png",
+        "new":  "01_paper/figures/vi/dipole_learning.png",
+        "sha256":  "9cdd9b82254080575794683853f4ea215278d2c9db3bad4f2a02e5aa17d411f5"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/dipole_learning.svg",
+        "new":  "01_paper/figures/vi/dipole_learning.svg",
+        "sha256":  "e5a2b401642ea85bff9e292b110c408299a42057bb9f7117a4ee81c120e5e032"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/fem_real_tradeoff.pdf",
+        "new":  "01_paper/figures/vi/fem_real_tradeoff.pdf",
+        "sha256":  "f6184dc83ddd83237acff71c7a79dd846cc5f23db2393fdf39437bd8fee415a1"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/fem_real_tradeoff.png",
+        "new":  "01_paper/figures/vi/fem_real_tradeoff.png",
+        "sha256":  "b4d8667bc9220121fa45b4a2c1d3dceb97e7bacac32ac42e04d1a01a98884dc0"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/fem_real_tradeoff.svg",
+        "new":  "01_paper/figures/vi/fem_real_tradeoff.svg",
+        "sha256":  "839a486fc2c4c82b06a7b21a2c9d4e4aac30ecdc89dbdc0feb085ef78d490387"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/measured_examples.pdf",
+        "new":  "01_paper/figures/vi/measured_examples.pdf",
+        "sha256":  "38c25ae4e1a9978c58f682ac8fd96bb96e65100ea4d839b1a1d1ef606c078cbd"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/measured_examples.png",
+        "new":  "01_paper/figures/vi/measured_examples.png",
+        "sha256":  "a99da2f6754d40fea86f5ba4b4f685a2d3ba4ad1d3232c22b2a4c5a4ddb0ad8a"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/measured_examples.svg",
+        "new":  "01_paper/figures/vi/measured_examples.svg",
+        "sha256":  "b1e488aaba45e3b8733e1e7bbb623b0e473c185a37f22030303f530c824aa945"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/physics_flow.pdf",
+        "new":  "01_paper/figures/vi/physics_flow.pdf",
+        "sha256":  "f8586a7fd023a1922ba88efd91e7b5b8f73170cb43914c062d84ce91356b288a"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/physics_flow.png",
+        "new":  "01_paper/figures/vi/physics_flow.png",
+        "sha256":  "ebfee0cbf6c2ee9919b48617b6f99b243b2f7baacf9c32dd439c7c22b19f9963"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/physics_flow.svg",
+        "new":  "01_paper/figures/vi/physics_flow.svg",
+        "sha256":  "89e5a687821b9bd33595fea8b4aad03dc3a99b92a366218b39ecdfe38965b07d"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/training_paths.pdf",
+        "new":  "01_paper/figures/vi/training_paths.pdf",
+        "sha256":  "871a96b0bf70096d4d385124cc20e872ca98d378474f88ca3d03b31690b3f83a"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/training_paths.png",
+        "new":  "01_paper/figures/vi/training_paths.png",
+        "sha256":  "8be2efb513e7c846d410e9d3cac4e1d8985601f2e98166ca19d2d1103fd3e520"
+    },
+    {
+        "old":  "ieee_draft/figures/vi/training_paths.svg",
+        "new":  "01_paper/figures/vi/training_paths.svg",
+        "sha256":  "a419696411c86aff35db3e7d3b7a5b897ea880e30ce8478bd5f94c335156510c"
+    },
+    {
+        "old":  "ieee_draft/previews/en-updated-12.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/en-updated-12.png",
+        "sha256":  "1f5a6e98d44afb978329d2ae513fc3fa33d11454521ca783b8d2dc252ddee24e"
+    },
+    {
+        "old":  "ieee_draft/previews/main_updated.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/main_updated.txt",
+        "sha256":  "5dc7cc91c0bf00e3988de73a02f9dc7fd80cabde2c7f60ba27721a662416641d"
+    },
+    {
+        "old":  "ieee_draft/previews/main_vi_figures_updated.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/main_vi_figures_updated.txt",
+        "sha256":  "01b74b5e62659ed2e52eb915381dfbe54cf5779415a610003d500b13539dbdbb"
+    },
+    {
+        "old":  "ieee_draft/previews/main_vi_updated.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/main_vi_updated.txt",
+        "sha256":  "b8bbea8fe1483991abfa1b95b102a8d3cc97eba84b31f1b4b85cadc724d26149"
+    },
+    {
+        "old":  "ieee_draft/previews/manuscript-01.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/manuscript-01.png",
+        "sha256":  "a6a9f84c2607487ddd94c375a4df7e0c2481dc75d7c6b3e2b72ee0a769111878"
+    },
+    {
+        "old":  "ieee_draft/previews/manuscript-07.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/manuscript-07.png",
+        "sha256":  "280eaf23706332315e7574cbbc409c3cc3809a705e43cd98bfc0e555bb316136"
+    },
+    {
+        "old":  "ieee_draft/previews/manuscript-10.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/manuscript-10.png",
+        "sha256":  "181cf8ac2632af03474884960ada22848b678f85b6161bceaeb7d3d5e2a6b17c"
+    },
+    {
+        "old":  "ieee_draft/previews/manuscript-12.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/manuscript-12.png",
+        "sha256":  "2c954d5a71450806d987ff4490ea7f460098bb0e0ef8b3cce9ac8bdf04a7cfe6"
+    },
+    {
+        "old":  "ieee_draft/previews/manuscript.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/manuscript.txt",
+        "sha256":  "d3b9d01aa2fb834e0fa91d7f35ff85ff8e9b43289b625c68b8546ee03aef9213"
+    },
+    {
+        "old":  "ieee_draft/previews/results-guide-08.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/results-guide-08.png",
+        "sha256":  "393563c429f28ed1072175b413834d7bf291ee6dbb3dd7b1da545fa76ffc7d16"
+    },
+    {
+        "old":  "ieee_draft/previews/results-guide-09.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/results-guide-09.png",
+        "sha256":  "a905c2c51ec3d88291dd29ac5d597b88c85fc97f8c54ba18e98e89b360224ce3"
+    },
+    {
+        "old":  "ieee_draft/previews/template-main-01.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/template-main-01.png",
+        "sha256":  "e12c0fa319f2effbfe6a3af0f4a6324b0cf33e7422a464c97d3f6772e4be6649"
+    },
+    {
+        "old":  "ieee_draft/previews/template-main-14.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/template-main-14.png",
+        "sha256":  "580cfed83cb9d95f3afd9bbed52bdda8a548dc53b6d5e6b8eee80f4538b3d566"
+    },
+    {
+        "old":  "ieee_draft/previews/template-main-15.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/template-main-15.png",
+        "sha256":  "3f21597e8fdb24cc99667848ed2162238fce5327b21b4d46de8b93fe82999311"
+    },
+    {
+        "old":  "ieee_draft/previews/vi-updated-04.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/vi-updated-04.png",
+        "sha256":  "db533dba236876b0215ac43209b150f73bda0d6512f7e81481c96db46052b6bc"
+    },
+    {
+        "old":  "ieee_draft/previews/vi-updated-05.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/vi-updated-05.png",
+        "sha256":  "2e62a020298b5abd9c8ffaef8e2044152ca96abec13db4819bc7e616926e4667"
+    },
+    {
+        "old":  "ieee_draft/previews/vi-updated-06.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/vi-updated-06.png",
+        "sha256":  "f76ee8caf49d262f1e81426509e82a59aade18daa794f10259e31f6d9f2013dc"
+    },
+    {
+        "old":  "ieee_draft/previews/vi-updated-07.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/vi-updated-07.png",
+        "sha256":  "4176813c735f493553612faa538fa10d9842a474c51dea5f9d11ffd940fb4a57"
+    },
+    {
+        "old":  "ieee_draft/previews/vi-updated-10.png",
+        "new":  "99_luu_tru/kiem_tra_pdf/vi-updated-10.png",
+        "sha256":  "cd9a527b0c06ec4cc5d3453af9ab55fa831adc540fbda880f3d1a400ebac195f"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/build_paper_assets.py",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/build_paper_assets.py",
+        "sha256":  "8b8a5ac3905ae7d3f42938d24a7cd6e79661f0759b45f615e8a62783a8bc240e"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/build_paper_diagrams.py",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/build_paper_diagrams.py",
+        "sha256":  "cf47e81021752e8980a0def61895153f80a3a3ab6bb50482a9700f9771eff939"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/FIGURE_ARCHITECTURE_VI.md",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/FIGURE_ARCHITECTURE_VI.md",
+        "sha256":  "9565df3c71233401f9e2250beb1765106c3280b101472a9be97f9bb0b3e78826"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main-check.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main-check.txt",
+        "sha256":  "e851fabf6d4d28ce14b1b43f285bfe0eb6adab26089e05573cbc9130fb9be687"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main.aux",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main.aux",
+        "sha256":  "f91382314ff11587e928e47a31ef0c14b133ae3ceca686681473f954a89bbaee"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main.bbl",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main.bbl",
+        "sha256":  "6c997edc5cd96894bb1cbc6203e775fee00a9c290dfe4aa1fad07bb91a448b56"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main.log",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main.log",
+        "sha256":  "06384795b149a34910ecbbd40782ad28292803109616e9714f8a18afd0c1a32a"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main.out",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main.out",
+        "sha256":  "c7f41d30022bc9a14624b7116feed5b7b61994ef5943ae290ec9326df4a6b22b"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main.pdf",
+        "sha256":  "a88f9f74c7748eeaeb48805ff5afc5f3c3c9bcb7e3593279e54566e83a837c9a"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main.tex",
+        "sha256":  "666613bb2ad387e0dc2d05e8ed1818e9506674083494231e4908a13aa0f4c303"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures-check.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures-check.txt",
+        "sha256":  "aebca2b3e30f0681e0cd595ab734b8f764078594fac8ec8751803b27518ec321"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures.aux",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures.aux",
+        "sha256":  "6e5cf4f6c01d619144fc092ac2b989e8221170d955734b1122b728879248b082"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures.bbl",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures.bbl",
+        "sha256":  "6c997edc5cd96894bb1cbc6203e775fee00a9c290dfe4aa1fad07bb91a448b56"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures.log",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures.log",
+        "sha256":  "b569bb8b8bd4c94e1975b1aac6aed77c7a29782a4505565f025f7fc7cf9eadce"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures.out",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures.out",
+        "sha256":  "c7f41d30022bc9a14624b7116feed5b7b61994ef5943ae290ec9326df4a6b22b"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures.pdf",
+        "sha256":  "bdbf6dde3a9372153a0d9410b29b6487c9dd5f5faeef861bac6b392304fc770a"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/main_vi_figures.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/main_vi_figures.tex",
+        "sha256":  "eab19733b32d391b04f71a61819cc32b2e1163483afe99a5bc8cbeb6dd58b8bf"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/package_paper.py",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/package_paper.py",
+        "sha256":  "f60e5553303a9c7952c4b948be54885273506531fa2654778c0cacbf5f3c4576"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/PAPER_EXPLANATION_VI.md",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/PAPER_EXPLANATION_VI.md",
+        "sha256":  "cd3ecf1919df532029cfe7acf602c4328c506ac6047b66b0f7434e87703263f2"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/README_VI.md",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/README_VI.md",
+        "sha256":  "8f6ba5b29f45f1de44b054a0f229d8a2f7a6456979c49aa0b56110369db9c482"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/references.bib",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/references.bib",
+        "sha256":  "2697c94b053826e391334edc1034f98bb353d7c3123834555aa6fa2352807f07"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/dipole_runs.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/dipole_runs.csv",
+        "sha256":  "3bc6322f9e188b7e824fdb91a51aa3e4cc9aff1d6e8e42df8420f6839bd56b48"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/dipole_summary.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/dipole_summary.csv",
+        "sha256":  "910f9ad9f9b90850f51b7a5d876e2874d6df571d5da18a9a1257985adbdc3e97"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/fem_runs.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/fem_runs.csv",
+        "sha256":  "1ee4e6f00f998d730a1f5f93cebfed2b2df485ca0553ae677c84cb79b410fe9e"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/fem_summary.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/fem_summary.csv",
+        "sha256":  "3c4074e5a3e00407732442a19f24e972f36ffc0f3b3e7d3c39b756643c00423f"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/manifest.json",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/manifest.json",
+        "sha256":  "f84ed82e67e829059971575feb95f7282157bef4c5901b90c2faa68aa5e262df"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/real_runs.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/real_runs.csv",
+        "sha256":  "dff2432500570c4191312a00afb83ee89fb3aafe1de3a2cf77b5279f589bce64"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/real_specimens.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/real_specimens.csv",
+        "sha256":  "5844b4ff58cc55bbb2616af113505a2705e1c74dfb70657a791d255e10846d0c"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/evidence/real_summary.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/evidence/real_summary.csv",
+        "sha256":  "4b7eb174e8d1eabf62f9d15a1e178afe97b6218276be23c783384031bde184dc"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/architecture.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/architecture.pdf",
+        "sha256":  "d88ff8e2bce38085ae63d8ea1144c68bc5e046a053656fff783199a35725df24"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/architecture.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/architecture.tex",
+        "sha256":  "71b77540f48f1340fb7afaafdf6f75aefa7a2ad2b5f955b6956bdfc6d9f6532c"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/architecture.tikz",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/architecture.tikz",
+        "sha256":  "2f3c4c5e20e487fc476797023d2fb8329bb502aa2f99f28026d847cc1d3a1331"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/diagram_checks.json",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/diagram_checks.json",
+        "sha256":  "adf91332eb0cf8071d7a3fd4827654916ff70175a3a17b7b65add86bf2cab0d3"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/dipole_learning.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/dipole_learning.pdf",
+        "sha256":  "4178fd16b6ee7b439957281e44ffa63f5b74fd22de67c39be3e9243fc4f1e0d0"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/fem_real_tradeoff.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/fem_real_tradeoff.pdf",
+        "sha256":  "f44dfaa727d36511da6262d92a1a32788845ef1162e8ea5f139ac3146e7559b9"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/measured_examples.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/measured_examples.pdf",
+        "sha256":  "28ebc0a5867c971a93076082bd52a44d43f0fc565ad7e2119180ebb93b48b065"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/physics_flow.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/physics_flow.pdf",
+        "sha256":  "017f76c711bcc907ce246a188ed1f79f97658701c92939fa49c8fc9cd7a6e1b9"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/training_paths.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/training_paths.pdf",
+        "sha256":  "3db3a79eb791feb592f78264510403df28b85e102637dbe64ef5b387161829df"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/vi/architecture.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/vi/architecture.pdf",
+        "sha256":  "5132b6d2cfcd3000b5d63bbc81abe41b985b426ed2b52435cf50827a24e1c540"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/vi/dipole_learning.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/vi/dipole_learning.pdf",
+        "sha256":  "c8f06bbe6be2b86b5c8c5e749bf4425e74666410c0ab4ea8cf678941a231770c"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/vi/fem_real_tradeoff.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/vi/fem_real_tradeoff.pdf",
+        "sha256":  "dc363674397806373b93633bde6af509bcfe1b32120fdeb47551187fec2008b6"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/vi/measured_examples.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/vi/measured_examples.pdf",
+        "sha256":  "2949fdec721c352725e09e34c6ecf6598e1e95c84e57d9742a4909a243379ddf"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/vi/physics_flow.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/vi/physics_flow.pdf",
+        "sha256":  "f8586a7fd023a1922ba88efd91e7b5b8f73170cb43914c062d84ce91356b288a"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/figures/vi/training_paths.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/figures/vi/training_paths.pdf",
+        "sha256":  "871a96b0bf70096d4d385124cc20e872ca98d378474f88ca3d03b31690b3f83a"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/01_introduction.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/01_introduction.tex",
+        "sha256":  "25738a839b674502086b4841543a761468060e0328b54046bd68846485cac9ea"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/02_forward_models.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/02_forward_models.tex",
+        "sha256":  "d6a9b9912e6b0ab89dcc4ef4375198fca1363271bb669b6c7f658400b674e2a3"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/03_method.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/03_method.tex",
+        "sha256":  "029db97dc187f9618640a69f9c28b32fb9b2a83627e5de46b95531ef5dba64ff"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/04_experiments.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/04_experiments.tex",
+        "sha256":  "39b9e7b8af6d69b12314480c045076c369ebe2007fae3025c55c0d40e029c836"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/05_results.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/05_results.tex",
+        "sha256":  "ed227891da7ab171d1a04bd1a4096ea1d108630b59f82f3d32cfe8285a05482e"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/06_discussion.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/06_discussion.tex",
+        "sha256":  "43de2f13933ab8700da8b57ad96f87d362797e19c90853755ed106063bf19331"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/sections/07_appendix.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/sections/07_appendix.tex",
+        "sha256":  "377443dfb1dcba709a9c5a7dbd77a9c4fcad2bfe7e5aaeda568bd5685a630998"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/tables/dipole_real.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/tables/dipole_real.tex",
+        "sha256":  "1ad5b7850ba17ef327e032fefacfbbd2c45acf408913dcfedc51aa9d30e9ac3c"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/tables/dipole_selected.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/tables/dipole_selected.tex",
+        "sha256":  "99db9079901959d9b7aaebbc9ba2e2751dc02e2e59aaf3d9a5b74c16cfac2e33"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/tables/fem_real.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/tables/fem_real.tex",
+        "sha256":  "49c0127ec0c5064162893ea1ae146fc423bc99543e9cafbb6233c02ad2a3d62d"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/tables/fem_simulation.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/tables/fem_simulation.tex",
+        "sha256":  "d23af7043d2d07faefa2c64c16d8584afee29bedb194ed0bbcb0cbfb9b7aa621"
+    },
+    {
+        "old":  "ieee_draft/previews/package_build_check/tables/real_specimens.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/package_build_check/tables/real_specimens.tex",
+        "sha256":  "982d58830967a2a2075efa2ac0f1ee40dfbcf03ef9c694d4fc85c2e399fc26ff"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/build_paper_assets.py",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/build_paper_assets.py",
+        "sha256":  "5edabc4d113eab805e0ef2d7c23eb846d35004c7eeaa4e26852f593f2bef864e"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/build_paper_diagrams.py",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/build_paper_diagrams.py",
+        "sha256":  "cf47e81021752e8980a0def61895153f80a3a3ab6bb50482a9700f9771eff939"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/FIGURE_ARCHITECTURE_VI.md",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/FIGURE_ARCHITECTURE_VI.md",
+        "sha256":  "9565df3c71233401f9e2250beb1765106c3280b101472a9be97f9bb0b3e78826"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/IEEEtran.cls",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/IEEEtran.cls",
+        "sha256":  "c972aca108fda004c3514d63658e02816da2e54d9a1451e870b9bd970e003f55"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main-check.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main-check.txt",
+        "sha256":  "161d6da82298a4a786675af2e4d3196212fe892f430cb05040582757960bcaa3"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main.aux",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main.aux",
+        "sha256":  "55eb82d1cb9ecd5d667ad1e673f4ee33c7f39ffa8a605def460b3d7977271b79"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main.bbl",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main.bbl",
+        "sha256":  "6c997edc5cd96894bb1cbc6203e775fee00a9c290dfe4aa1fad07bb91a448b56"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main.log",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main.log",
+        "sha256":  "8614a5cdd8bf5f8a5caf878f0ba0722520237f34dbab0c1952f3703300601005"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main.out",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main.out",
+        "sha256":  "4b88289b96d543c40aaf2a99d1574537fc48e84ee84235e03e7c55068e6c86ba"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main.pdf",
+        "sha256":  "0a3817b31b619da57d6e67db5714a871e992a3a51d2c2e7b576011de7894138b"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main.tex",
+        "sha256":  "994e0ce04d840c06b06effcddf065e60748bca3f2b11f8de9df3d9dea3fc2d8c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures-check.txt",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures-check.txt",
+        "sha256":  "0206aca4149573d10c0093f14a2380ae22489e520a2e891175b4c76a8986a78a"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures.aux",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures.aux",
+        "sha256":  "8fda95d00fd1026c888142ca6aebe70994b50d931c1d96e429dcbbedc56a9d5e"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures.bbl",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures.bbl",
+        "sha256":  "6c997edc5cd96894bb1cbc6203e775fee00a9c290dfe4aa1fad07bb91a448b56"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures.log",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures.log",
+        "sha256":  "816547d1ab9db3cb61f1de94234e28682075e7c84db9a8fa9122f6a218e6ade0"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures.out",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures.out",
+        "sha256":  "4b88289b96d543c40aaf2a99d1574537fc48e84ee84235e03e7c55068e6c86ba"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures.pdf",
+        "sha256":  "88325960c7bb30ccba224f5add883f8c37cae108baee31ecd8341ffef0d3eee0"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/main_vi_figures.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/main_vi_figures.tex",
+        "sha256":  "eab19733b32d391b04f71a61819cc32b2e1163483afe99a5bc8cbeb6dd58b8bf"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/package_paper.py",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/package_paper.py",
+        "sha256":  "092b219325888cdfbe071593e78b38ac9b57dfbe9c518bb7d6b5996d5b58384c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/PAPER_EXPLANATION_VI.md",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/PAPER_EXPLANATION_VI.md",
+        "sha256":  "eda3bec8675cbd6c52ec0c882d55c96ba5e4cdb54ee39862d57937f18a88b298"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/README_VI.md",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/README_VI.md",
+        "sha256":  "25882c420d74f270caf1470d1500a4a0fca14b46b54c7d092caee4be2b5598ec"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/references.bib",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/references.bib",
+        "sha256":  "2697c94b053826e391334edc1034f98bb353d7c3123834555aa6fa2352807f07"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/dipole_runs.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/dipole_runs.csv",
+        "sha256":  "3bc6322f9e188b7e824fdb91a51aa3e4cc9aff1d6e8e42df8420f6839bd56b48"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/dipole_summary.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/dipole_summary.csv",
+        "sha256":  "910f9ad9f9b90850f51b7a5d876e2874d6df571d5da18a9a1257985adbdc3e97"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/fem_runs.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/fem_runs.csv",
+        "sha256":  "1ee4e6f00f998d730a1f5f93cebfed2b2df485ca0553ae677c84cb79b410fe9e"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/fem_summary.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/fem_summary.csv",
+        "sha256":  "3c4074e5a3e00407732442a19f24e972f36ffc0f3b3e7d3c39b756643c00423f"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/manifest.json",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/manifest.json",
+        "sha256":  "b7448f8d37e2eca79847525b1eaff9be7eb9c8348ba50553e8af0a803e6e48c8"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/real_runs.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/real_runs.csv",
+        "sha256":  "dff2432500570c4191312a00afb83ee89fb3aafe1de3a2cf77b5279f589bce64"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/real_specimens.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/real_specimens.csv",
+        "sha256":  "5844b4ff58cc55bbb2616af113505a2705e1c74dfb70657a791d255e10846d0c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/real_summary.csv",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/real_summary.csv",
+        "sha256":  "4b7eb174e8d1eabf62f9d15a1e178afe97b6218276be23c783384031bde184dc"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/evidence/template_adaptation.json",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/evidence/template_adaptation.json",
+        "sha256":  "90180c9c3af79e93679c809534bf392cbb4af0302efcff2fd411025e735115c5"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/architecture.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/architecture.pdf",
+        "sha256":  "d88ff8e2bce38085ae63d8ea1144c68bc5e046a053656fff783199a35725df24"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/architecture.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/architecture.tex",
+        "sha256":  "71b77540f48f1340fb7afaafdf6f75aefa7a2ad2b5f955b6956bdfc6d9f6532c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/architecture.tikz",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/architecture.tikz",
+        "sha256":  "2f3c4c5e20e487fc476797023d2fb8329bb502aa2f99f28026d847cc1d3a1331"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/diagram_checks.json",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/diagram_checks.json",
+        "sha256":  "adf91332eb0cf8071d7a3fd4827654916ff70175a3a17b7b65add86bf2cab0d3"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/dipole_learning.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/dipole_learning.pdf",
+        "sha256":  "684cd6ca49f1f5675a840e7aed95a29ce34816ff14aed8931f0afb95178d3b4e"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/fem_real_tradeoff.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/fem_real_tradeoff.pdf",
+        "sha256":  "0a8dfd17513024b22c54e818c5b89a8ba492d902855f3e210a31e3f8110a1a0c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/measured_examples.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/measured_examples.pdf",
+        "sha256":  "0c0a8c315ff6edccf9a379c2d90fdb58bca6204463327e9c0d0dbbf57d2e6308"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/physics_flow.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/physics_flow.pdf",
+        "sha256":  "017f76c711bcc907ce246a188ed1f79f97658701c92939fa49c8fc9cd7a6e1b9"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/training_paths.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/training_paths.pdf",
+        "sha256":  "3db3a79eb791feb592f78264510403df28b85e102637dbe64ef5b387161829df"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/vi/architecture.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/vi/architecture.pdf",
+        "sha256":  "5132b6d2cfcd3000b5d63bbc81abe41b985b426ed2b52435cf50827a24e1c540"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/vi/dipole_learning.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/vi/dipole_learning.pdf",
+        "sha256":  "10bc2bb93883a0a94382403b1f89e3880e3a38b1930002931285efa67c8b238d"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/vi/fem_real_tradeoff.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/vi/fem_real_tradeoff.pdf",
+        "sha256":  "f6184dc83ddd83237acff71c7a79dd846cc5f23db2393fdf39437bd8fee415a1"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/vi/measured_examples.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/vi/measured_examples.pdf",
+        "sha256":  "38c25ae4e1a9978c58f682ac8fd96bb96e65100ea4d839b1a1d1ef606c078cbd"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/vi/physics_flow.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/vi/physics_flow.pdf",
+        "sha256":  "f8586a7fd023a1922ba88efd91e7b5b8f73170cb43914c062d84ce91356b288a"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/figures/vi/training_paths.pdf",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/figures/vi/training_paths.pdf",
+        "sha256":  "871a96b0bf70096d4d385124cc20e872ca98d378474f88ca3d03b31690b3f83a"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/01_introduction.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/01_introduction.tex",
+        "sha256":  "08747c9bd83fdfff356c55cab728f6d1948a2c22f662b438e757c24b5c0dd202"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/02_forward_models.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/02_forward_models.tex",
+        "sha256":  "70130b509ca546ded0d295212388ef6486f3ea0a2af165625e6c71f18dc62ff4"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/03_method.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/03_method.tex",
+        "sha256":  "bcb208f0884e74b199c27c1749f03ef0ae1d044d5fde551a8466e23b82bd6036"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/04_experiments.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/04_experiments.tex",
+        "sha256":  "250ac3800c180766ad8f69320df410ea0844afaf896771cc73d5e6dbd7f2aa96"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/05_results.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/05_results.tex",
+        "sha256":  "f26af51eb403f843391bd40f83731675ba839220a751c5d2d44d01b36c2cc12c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/06_discussion.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/06_discussion.tex",
+        "sha256":  "93f1d30b3b66831849f6c18bdd7de7093b4d3e21fe1ea8378556c1b3d1764cd7"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/07_appendix.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/07_appendix.tex",
+        "sha256":  "377443dfb1dcba709a9c5a7dbd77a9c4fcad2bfe7e5aaeda568bd5685a630998"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/acknowledgment.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/acknowledgment.tex",
+        "sha256":  "022a9326b1f0d13f036672b962f8d4450beb4bcb9049dc277dd5c963d2568e63"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/conclusion.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/conclusion.tex",
+        "sha256":  "2367928fa27b18b522bccb268395ed17e7bee8d05a93f29c44cb7ae4c2762ac4"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/sections/disclosure.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/sections/disclosure.tex",
+        "sha256":  "a8600a18a32eee9d77aa15e72f8873f96a2bd07c6bb0a60473cae8ec7417b2eb"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/tables/dipole_real.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/tables/dipole_real.tex",
+        "sha256":  "1ad5b7850ba17ef327e032fefacfbbd2c45acf408913dcfedc51aa9d30e9ac3c"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/tables/dipole_selected.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/tables/dipole_selected.tex",
+        "sha256":  "99db9079901959d9b7aaebbc9ba2e2751dc02e2e59aaf3d9a5b74c16cfac2e33"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/tables/fem_real.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/tables/fem_real.tex",
+        "sha256":  "49c0127ec0c5064162893ea1ae146fc423bc99543e9cafbb6233c02ad2a3d62d"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/tables/fem_simulation.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/tables/fem_simulation.tex",
+        "sha256":  "d23af7043d2d07faefa2c64c16d8584afee29bedb194ed0bbcb0cbfb9b7aa621"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/tables/real_specimens.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/tables/real_specimens.tex",
+        "sha256":  "982d58830967a2a2075efa2ac0f1ee40dfbcf03ef9c694d4fc85c2e399fc26ff"
+    },
+    {
+        "old":  "ieee_draft/previews/template_rewrite_package_check/tables/results_overview.tex",
+        "new":  "99_luu_tru/kiem_tra_pdf/template_rewrite_package_check/tables/results_overview.tex",
+        "sha256":  "fc4f648dcbe9074f9f5700ded70f8a9c6df0e7a78645f31b5a822c493232e236"
+    },
+    {
+        "old":  "ieee_draft/sections/01_introduction.tex",
+        "new":  "01_paper/sections/01_introduction.tex",
+        "sha256":  "08747c9bd83fdfff356c55cab728f6d1948a2c22f662b438e757c24b5c0dd202"
+    },
+    {
+        "old":  "ieee_draft/sections/02_forward_models.tex",
+        "new":  "01_paper/sections/02_forward_models.tex",
+        "sha256":  "70130b509ca546ded0d295212388ef6486f3ea0a2af165625e6c71f18dc62ff4"
+    },
+    {
+        "old":  "ieee_draft/sections/03_method.tex",
+        "new":  "01_paper/sections/03_method.tex",
+        "sha256":  "bcb208f0884e74b199c27c1749f03ef0ae1d044d5fde551a8466e23b82bd6036"
+    },
+    {
+        "old":  "ieee_draft/sections/04_experiments.tex",
+        "new":  "01_paper/sections/04_experiments.tex",
+        "sha256":  "250ac3800c180766ad8f69320df410ea0844afaf896771cc73d5e6dbd7f2aa96"
+    },
+    {
+        "old":  "ieee_draft/sections/05_results.tex",
+        "new":  "01_paper/sections/05_results.tex",
+        "sha256":  "f26af51eb403f843391bd40f83731675ba839220a751c5d2d44d01b36c2cc12c"
+    },
+    {
+        "old":  "ieee_draft/sections/06_discussion.tex",
+        "new":  "01_paper/sections/06_discussion.tex",
+        "sha256":  "93f1d30b3b66831849f6c18bdd7de7093b4d3e21fe1ea8378556c1b3d1764cd7"
+    },
+    {
+        "old":  "ieee_draft/sections/07_appendix.tex",
+        "new":  "01_paper/sections/07_appendix.tex",
+        "sha256":  "377443dfb1dcba709a9c5a7dbd77a9c4fcad2bfe7e5aaeda568bd5685a630998"
+    },
+    {
+        "old":  "ieee_draft/sections/acknowledgment.tex",
+        "new":  "01_paper/sections/acknowledgment.tex",
+        "sha256":  "022a9326b1f0d13f036672b962f8d4450beb4bcb9049dc277dd5c963d2568e63"
+    },
+    {
+        "old":  "ieee_draft/sections/conclusion.tex",
+        "new":  "01_paper/sections/conclusion.tex",
+        "sha256":  "2367928fa27b18b522bccb268395ed17e7bee8d05a93f29c44cb7ae4c2762ac4"
+    },
+    {
+        "old":  "ieee_draft/sections/disclosure.tex",
+        "new":  "01_paper/sections/disclosure.tex",
+        "sha256":  "a8600a18a32eee9d77aa15e72f8873f96a2bd07c6bb0a60473cae8ec7417b2eb"
+    },
+    {
+        "old":  "ieee_draft/tables/dipole_real.tex",
+        "new":  "01_paper/tables/dipole_real.tex",
+        "sha256":  "1ad5b7850ba17ef327e032fefacfbbd2c45acf408913dcfedc51aa9d30e9ac3c"
+    },
+    {
+        "old":  "ieee_draft/tables/dipole_selected.tex",
+        "new":  "01_paper/tables/dipole_selected.tex",
+        "sha256":  "99db9079901959d9b7aaebbc9ba2e2751dc02e2e59aaf3d9a5b74c16cfac2e33"
+    },
+    {
+        "old":  "ieee_draft/tables/fem_real.tex",
+        "new":  "01_paper/tables/fem_real.tex",
+        "sha256":  "49c0127ec0c5064162893ea1ae146fc423bc99543e9cafbb6233c02ad2a3d62d"
+    },
+    {
+        "old":  "ieee_draft/tables/fem_simulation.tex",
+        "new":  "01_paper/tables/fem_simulation.tex",
+        "sha256":  "d23af7043d2d07faefa2c64c16d8584afee29bedb194ed0bbcb0cbfb9b7aa621"
+    },
+    {
+        "old":  "ieee_draft/tables/real_specimens.tex",
+        "new":  "01_paper/tables/real_specimens.tex",
+        "sha256":  "982d58830967a2a2075efa2ac0f1ee40dfbcf03ef9c694d4fc85c2e399fc26ff"
+    },
+    {
+        "old":  "ieee_draft/tables/results_overview.tex",
+        "new":  "01_paper/tables/results_overview.tex",
+        "sha256":  "fc4f648dcbe9074f9f5700ded70f8a9c6df0e7a78645f31b5a822c493232e236"
+    },
+    {
+        "old":  "review_notes/build_catalog.py",
+        "new":  "05_cong_cu/build_catalog.py",
+        "sha256":  "19de2baa29cf82b47a955e502d21fe558f714860485cec23bdf889f4bbb1722c"
+    },
+    {
+        "old":  "review_notes/build_figures_vi.py",
+        "new":  "05_cong_cu/build_figures_vi.py",
+        "sha256":  "795d8ac2afde5606d72d2fb41eae304c3364417c6d2e8b348d8d1a5e23812ada"
+    },
+    {
+        "old":  "review_notes/build_full_results_vi.py",
+        "new":  "05_cong_cu/build_full_results_vi.py",
+        "sha256":  "53b25476852312c2be8004480607e096598cad1fb3fa39f45a9fcd97dda89433"
+    },
+    {
+        "old":  "review_notes/DANH_MUC_THI_NGHIEM.md",
+        "new":  "02_giai_thich/DANH_MUC_THI_NGHIEM.md",
+        "sha256":  "3e550c2069ad6a63edd497f6230f0a9b8a983315bcbc7d8afdfe46f84397dfbd"
+    },
+    {
+        "old":  "review_notes/offset_runs.json",
+        "new":  "04_du_lieu/offset_runs.json",
+        "sha256":  "154e73a6d207792f44cc40281cdca3dd6d2f7fcd680da091aee1855a644d2631"
+    },
+    {
+        "old":  "review_notes/per_crack_comparison.csv",
+        "new":  "04_du_lieu/per_crack_comparison.csv",
+        "sha256":  "ab2166a55dd73d6cc1fd8cd5a0d229803aa0f39914a3ad09a2f8c0a1bb37b3af"
+    },
+    {
+        "old":  "review_notes/real_predictions_complete.csv",
+        "new":  "04_du_lieu/real_predictions_complete.csv",
+        "sha256":  "4098ab04db1a6321040f878e10f4eb8df27a911075e0b724ea5e5b8d671fae47"
+    },
+    {
+        "old":  "review_notes/report-page-01.png",
+        "new":  "99_luu_tru/report_goc/report-page-01.png",
+        "sha256":  "38c8e062fe5c3831a2ba548abf240b67e21b1060f038148aa977993ecaaed166"
+    },
+    {
+        "old":  "review_notes/report-page-02.png",
+        "new":  "99_luu_tru/report_goc/report-page-02.png",
+        "sha256":  "bf0fb558405c181469b3dd4d34f3447c1eb84c4bf60bf0c7cdb9549177293404"
+    },
+    {
+        "old":  "review_notes/report-page-03.png",
+        "new":  "99_luu_tru/report_goc/report-page-03.png",
+        "sha256":  "51acae4aa96607c7ac7b0c0021b1e1d9935c366a8a9b8dfcacd74deede332e95"
+    },
+    {
+        "old":  "review_notes/report-page-04.png",
+        "new":  "99_luu_tru/report_goc/report-page-04.png",
+        "sha256":  "2060e5f5b5a4f2ced618d16275f46a8093dd8b08ea3fcad955ec02c62de6bf71"
+    },
+    {
+        "old":  "review_notes/report-page-05.png",
+        "new":  "99_luu_tru/report_goc/report-page-05.png",
+        "sha256":  "8b37b9c6be876588b2720c0e220d6a8d0bcf3c81d644b2c126ade41843547753"
+    },
+    {
+        "old":  "review_notes/report-page-06.png",
+        "new":  "99_luu_tru/report_goc/report-page-06.png",
+        "sha256":  "50d97d1ddbd277f00fae0acf96c9926c247db81d4192449a8259a17e28389f69"
+    },
+    {
+        "old":  "review_notes/report-page-07.png",
+        "new":  "99_luu_tru/report_goc/report-page-07.png",
+        "sha256":  "85200d1914cf959d649cdda1359257f50bd12ae98c526d2db90816642011ad99"
+    },
+    {
+        "old":  "review_notes/report-page-08.png",
+        "new":  "99_luu_tru/report_goc/report-page-08.png",
+        "sha256":  "bb0dc15eaecbcb0212d8a56d309de897b74e88d9a77ea4ce150f0776db6e2fd2"
+    },
+    {
+        "old":  "review_notes/report-page-09.png",
+        "new":  "99_luu_tru/report_goc/report-page-09.png",
+        "sha256":  "ae68002d4b6d1eef355c5b3eef9b244488ed97f731bf421df00349aeb81d297a"
+    },
+    {
+        "old":  "review_notes/report-page-10.png",
+        "new":  "99_luu_tru/report_goc/report-page-10.png",
+        "sha256":  "9032494b101460ce6fb06729dd2d5b2dcc147ac8b3eb9a16fad351e2369b33a2"
+    },
+    {
+        "old":  "review_notes/report-page-11.png",
+        "new":  "99_luu_tru/report_goc/report-page-11.png",
+        "sha256":  "9714ea43278a10c9fe5eaf773456ec82354c2bed12413ab9933aec4e97199fb0"
+    },
+    {
+        "old":  "review_notes/report-page-12.png",
+        "new":  "99_luu_tru/report_goc/report-page-12.png",
+        "sha256":  "2139b6f9f0d4fc7f4e3c6fdb57ebe14953b77d614a7397211c2f74f305cf65e3"
+    },
+    {
+        "old":  "review_notes/report-page-13.png",
+        "new":  "99_luu_tru/report_goc/report-page-13.png",
+        "sha256":  "05d12aac05e394ef749fdb2250ad4353c50a878f3b0c97b9c001ab5b4fc53341"
+    },
+    {
+        "old":  "review_notes/report-page-14.png",
+        "new":  "99_luu_tru/report_goc/report-page-14.png",
+        "sha256":  "8397bd604ddd6af318ab721832777ecdb10261afce4925cb2dcbcc6ee0ca6a00"
+    },
+    {
+        "old":  "review_notes/report_extracted.txt",
+        "new":  "99_luu_tru/report_goc/report_extracted.txt",
+        "sha256":  "bac73e8e5d0502cae3490d5e2a0617d2a437fb20599903f18494f207e4f80cdc"
+    },
+    {
+        "old":  "review_notes/review_checks.json",
+        "new":  "99_luu_tru/kiem_tra_cu/review_checks.json",
+        "sha256":  "3093706d026771bbda2c7b6ad5e250711d262a5331c477f203c297b7a47cdc0b"
+    },
+    {
+        "old":  "review_notes/rewritten_results_manifest.json",
+        "new":  "04_du_lieu/rewritten_results_manifest.json",
+        "sha256":  "a15bbcdd139baf944fa952c8b1317fdaa960c9e87b177ef6037aa1ce85425d1a"
+    },
+    {
+        "old":  "review_notes/simulation_metrics_complete.csv",
+        "new":  "04_du_lieu/simulation_metrics_complete.csv",
+        "sha256":  "69b75e0dd549215f521649a55d34673a731ddb3ea5bd68ff38002e373a01099d"
+    }
+]

@@ -1,0 +1,40 @@
+[project]
+name = "pfl"
+version = "0.1.0"
+description = "Label-efficient PINN for ECT crack inversion: physics loss on unlabelled maps, then fine-tuning on real scans"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+]
+
+[dependency-groups]
+dev = [
+    "kaggle>=1.7.4.5",
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pfl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: needs the frozen synthetic dataset or the GPU"]
+
+# --- Required for the local GTX 1080 Ti (Pascal sm_61) ---
+# cu128+ wheels dropped Pascal kernels; force the cu126 index.
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

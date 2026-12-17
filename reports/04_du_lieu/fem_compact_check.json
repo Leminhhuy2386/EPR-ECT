@@ -1,0 +1,29 @@
+{
+ "sha256": "be31360f3488f7269945bc150fd174d182fa9a20c6e2345f1291f80b5991bc1b",
+ "n_geometries": 800,
+ "deltas": [
+  0.75,
+  0.93,
+  1.16,
+  1.43,
+  1.78,
+  2.2
+ ],
+ "heights": [
+  0.5,
+  0.75,
+  1.0
+ ],
+ "shapes": [
+  "Ellipse",
+  "Rectangular",
+  "Step_R",
+  "Step_T",
+  "Triangular"
+ ],
+ "decimation_rel_l2": {
+  "median": 0.0060377879999578,
+  "p95": 0.01146047841757536,
+  "max": 0.015720868483185768
+ }
+}

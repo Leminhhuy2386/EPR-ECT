@@ -1,0 +1,26 @@
+[
+  {
+    "name": "pinn_aug_p1_s0",
+    "seed": 0,
+    "labels": 230,
+    "surrogate": "offset",
+    "acc": 0.9310344827586207,
+    "mae_L": 0.1986160503992787
+  },
+  {
+    "name": "pinn_aug_p1_s1",
+    "seed": 1,
+    "labels": 230,
+    "surrogate": "offset",
+    "acc": 0.9379915305505142,
+    "mae_L": 0.26365895516384746
+  },
+  {
+    "name": "pinn_aug_p1_s2",
+    "seed": 2,
+    "labels": 230,
+    "surrogate": "offset",
+    "acc": 0.9364791288566243,
+    "mae_L": 0.23964925269772064
+  }
+]

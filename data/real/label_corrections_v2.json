@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "date": "2026-10-20",
+  "source": "FEM label audit (reports/label_audit, hypothesis H1) confirmed by the experimenter; file 8 is the W0.9 ellipse",
+  "note": "Applies to every frequency and scan of the listed crack numbers (the No<k> in the file names). Cracks 1-3, 9, 10 are unchanged.",
+  "cracks": {
+    "4": {"shape": "Triangular", "width": 0.7, "length": 10.0, "depth": 1.0},
+    "5": {"shape": "Triangular", "width": 0.7, "length": 10.0, "depth": 2.0},
+    "6": {"shape": "Triangular", "width": 0.7, "length": 10.0, "depth": 3.0},
+    "7": {"shape": "Ellipse", "width": 0.7, "length": 10.0, "depth": 3.0},
+    "8": {"shape": "Ellipse", "width": 0.9, "length": 10.0, "depth": 3.0}
+  }
+}

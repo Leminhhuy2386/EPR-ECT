@@ -1,0 +1,13 @@
+{
+  "moved_files_preserved": 367,
+  "python_sources_parsed": 55,
+  "live_source_manifests_verified": 3,
+  "frozen_protocol_raw_bytes_preserved": true,
+  "protocol_lf_hash_matches_ledger": true,
+  "latex_variants_built": 2,
+  "vietnamese_figures_built": 21,
+  "result_groups_verified": 65,
+  "real_prediction_rows": 1500,
+  "unit_tests": "not run: pytest absent in installed interpreters",
+  "lint_typecheck": "not configured; AST and end-to-end report generation verified"
+}

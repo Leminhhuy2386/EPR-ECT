@@ -1,0 +1,24 @@
+{
+  "simulated_cases_checked": 51,
+  "real_loco_cases_checked": 27,
+  "tn3_loco_cases_checked": 6,
+  "tn3_study": "supplemental_real_tn3_loco/6021a6eb016f0b66",
+  "ft_pipeline_timing_folds_checked": 10,
+  "ft_pipeline_timing_both_same_env": true,
+  "ft_pipeline_timing_study": "supplemental_ft_sup_timing",
+  "hybrid_r234_timing_enabled": true,
+  "hybrid_r234_timing_completed": true,
+  "hybrid_r234_timing_study": "supplemental_hybrid_r234_timing",
+  "prior_kl0_enabled": true,
+  "prior_kl0_cases_checked": 3,
+  "prior_kl0_paired_deltas_valid": true,
+  "prior_kl0_study": "supplemental_prior_kl_ablation",
+  "supplemental_checks": {
+    "step6_tn3_loco_6runs": true,
+    "step7_ft_pipeline_timing_same_env": true,
+    "step8_hybrid_r234_timing": true,
+    "step9_prior_kl0_control": true
+  },
+  "all_enabled_supplemental_passed": true,
+  "status": "completed"
+}

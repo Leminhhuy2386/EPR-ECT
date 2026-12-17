@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-12-11T04:26:54Z",
+  "expected_pack_sha256": "fd0f5d7761179c4c12b4f12de9abf9f46ebc4a6933d75d743ef9ad725cae6e9f",
+  "stages": {
+    "preflight": "passed",
+    "tn1_latency": "completed",
+    "tn5_hybrid": "completed",
+    "tn2_3_ablation_and_full100": "completed",
+    "optional_real_hybrid_full100": "optional_not_run"
+  },
+  "stage_details": {
+    "preflight": {
+      "pack_sha256": "fd0f5d7761179c4c12b4f12de9abf9f46ebc4a6933d75d743ef9ad725cae6e9f",
+      "env_id": "Tesla T4|torch=2.14.1+cu130|cuda=13.0"
+    },
+    "tn1_latency": {
+      "pack_sha256": "fd0f5d7761179c4c12b4f12de9abf9f46ebc4a6933d75d743ef9ad725cae6e9f",
+      "env_id": "Tesla T4|torch=2.14.1+cu130|cuda=13.0"
+    },
+    "tn5_hybrid": {
+      "pack_sha256": "fd0f5d7761179c4c12b4f12de9abf9f46ebc4a6933d75d743ef9ad725cae6e9f",
+      "env_id": "Tesla T4|torch=2.14.1+cu130|cuda=13.0"
+    },
+    "tn2_3_ablation_and_full100": {
+      "unique_env_ids": [
+        "Tesla T4|torch=2.14.1+cu130|cuda=13.0"
+      ],
+      "n_valid_runs": 51,
+      "missing_core_33_runs": []
+    }
+  },
+  "blocking_reasons": [],
+  "all_required_passed": true,
+  "exported_zip": "results_for_paper.zip",
+  "status": "completed"
+}

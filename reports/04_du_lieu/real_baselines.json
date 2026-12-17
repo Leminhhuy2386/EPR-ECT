@@ -1,0 +1,22 @@
+{
+ "median": {
+  "crack_acc": 0.0,
+  "mae_W": 0.06,
+  "mae_D": 0.6
+ },
+ "1nn": {
+  "crack_acc": 0.6,
+  "mae_W": 0.1,
+  "mae_D": 0.6
+ },
+ "physics_template_free_gain": {
+  "crack_acc": 0.8,
+  "mae_W": 0.35454545454545455,
+  "mae_D": 1.2603571428571427
+ },
+ "physics_template_fixed_gain_loco": {
+  "crack_acc": 0.9,
+  "mae_W": 0.39636363636363636,
+  "mae_D": 0.7178571428571429
+ }
+}
